@@ -1,0 +1,1464 @@
+{
+  "meta": {
+    "version": 2,
+    "updated": "2026-11-30",
+    "language": "fr",
+    "note": "Données issues de la préparation du voyage avec Claude (conversation du 1er novembre 2026). Horaires et prix relevés à cette date : à revérifier la semaine du départ. Les champs null sont inconnus : ne pas les inventer. v2 (30 nov. 2026) : ajout des conseils de Francesca."
+  },
+  "trip": {
+    "title": "Florence, nos 5 ans",
+    "travelers": "Pierre et sa femme",
+    "occasion": "5 ans ensemble / anniversaire",
+    "start": "2026-12-18",
+    "end": "2026-12-21",
+    "arrival": {
+      "date": "2026-12-18",
+      "time": "18:05",
+      "from": "Nantes",
+      "airport": "Aéroport de Florence Peretola (FLR)"
+    },
+    "departure": {
+      "date": "2026-12-21",
+      "time": "11:30",
+      "airport": "Aéroport de Florence Peretola (FLR)",
+      "be_at_airport": "10:00",
+      "taxi_from_hotel": "09:30"
+    },
+    "sunset": "≈ 16:40",
+    "weather": "≈ 3 à 11 °C, possible pluie",
+    "hotel_choice": {
+      "place_id": "horto-convento",
+      "status": "réservé, petit-déjeuner inclus"
+    },
+    "links": {
+      "carnet_v1": "https://claude.ai/artifact/Xoc859QfmGtZBCQMmc1ZQo",
+      "document_editable": "https://claude.ai/artifact/TTEFMqQ4eu56EFrAi4taKb"
+    }
+  },
+  "categories": {
+    "hotel": "Logement",
+    "sight": "À voir",
+    "restaurant": "Restaurant",
+    "bar": "Vin & apéritif",
+    "cafe": "Café & douceurs",
+    "shop": "Artisans",
+    "transport": "Transport",
+    "walk": "Balade & point de vue"
+  },
+  "places": [
+    {
+      "id": "horto-convento",
+      "name": "Hotel Horto Convento",
+      "category": "hotel",
+      "status": "réservé",
+      "area": "San Frediano (Oltrarno)",
+      "address": "Viale Ludovico Ariosto 13, 50124 Firenze",
+      "lat": 43.768772,
+      "lng": 11.240267,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": "Revolut Stays : 386 € les 3 nuits, ou 214 € + 29 108 RevPoints. Tripadvisor : à partir de 324 $ les 3 nuits (sans points).",
+      "why": "Ancien monastère du XIIe siècle avec grand jardin clos, calme, petit-déjeuner très apprécié. 9,8 sur Revolut, 4,6/5 sur 399 avis Tripadvisor.",
+      "tip": "15–20 min à pied du Ponte Vecchio. Deux avis récents évoquent des réservations non honorées : faire confirmer par e-mail après réservation, puis reconfirmer une semaine avant. Taxe de séjour 7 €/pers./nuit sur place.",
+      "maps_query": "Hotel Horto Convento, Viale Ariosto 13, Firenze"
+    },
+    {
+      "id": "calimala",
+      "name": "Hotel Calimala Florence",
+      "category": "hotel",
+      "status": "alternative",
+      "area": "Centre historique",
+      "address": "Via dei Lamberti 5, 50123 Firenze",
+      "lat": 43.770473,
+      "lng": 11.253995,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": "Revolut : 578 € les 3 nuits, ≈ 374 € + points. Tripadvisor : à partir de 479 $.",
+      "why": "Le mieux placé (tout à 5 min), toit-terrasse avec bar et restaurant, petit-déjeuner réputé, 4,9/5 sur 2 243 avis.",
+      "tip": "≈ 160 € de plus que l'Horto avec les points.",
+      "maps_query": "Hotel Calimala, Via dei Lamberti 5, Firenze"
+    },
+    {
+      "id": "number-nine",
+      "name": "Hotel Number Nine",
+      "category": "hotel",
+      "status": "alternative",
+      "area": "San Lorenzo",
+      "address": "Via dei Conti 9, 50123 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": "Revolut : 595 € les 3 nuits, 391 € + points.",
+      "why": "5 étoiles avec spa (jacuzzi, sauna, hammam), à 3 min du Duomo.",
+      "tip": "Seulement si le spa compte. Quartier plus touristique le soir.",
+      "maps_query": "Hotel Number Nine, Via dei Conti 9, Firenze"
+    },
+    {
+      "id": "palazzo-guadagni",
+      "name": "Hotel Palazzo Guadagni",
+      "category": "hotel",
+      "status": "hors-revolut",
+      "area": "Santo Spirito",
+      "address": "Piazza Santo Spirito 9, 50125 Firenze",
+      "lat": 43.766304,
+      "lng": 11.247347,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": "Tripadvisor : à partir de 665 $ les 3 nuits.",
+      "why": "Loggia-terrasse au-dessus des toits, plafonds peints, 4,7/5 sur 1 563 avis.",
+      "tip": "Le seul vrai « plus » si on veut monter en gamme. Même sans y dormir : apéritif au Loggia Roof Bar (fiche séparée).",
+      "maps_query": "Hotel Palazzo Guadagni, Piazza Santo Spirito 9, Firenze"
+    },
+    {
+      "id": "oltrarno-splendid",
+      "name": "Oltrarno Splendid",
+      "category": "hotel",
+      "status": "hors-revolut",
+      "area": "Oltrarno",
+      "address": "Via de' Serragli 7, 50124 Firenze",
+      "lat": 43.768482,
+      "lng": 11.24624,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": "Tripadvisor : à partir de 644 $ les 3 nuits.",
+      "why": "Maison d'hôtes intime dans un palais, 4,9/5 sur 97 avis, buffet de petit-déjeuner.",
+      "tip": null,
+      "maps_query": "Oltrarno Splendid, Via de' Serragli 7, Firenze"
+    },
+    {
+      "id": "soprarno-suites",
+      "name": "SoprArno Suites",
+      "category": "hotel",
+      "status": "hors-revolut",
+      "area": "Via Maggio",
+      "address": "Via Maggio 35, 50125 Firenze",
+      "lat": 43.765907,
+      "lng": 11.248592,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": "Tripadvisor : à partir de 609 $ les 3 nuits.",
+      "why": "4,8/5 sur 293 avis, 5 min du Ponte Vecchio, petit-déjeuner apprécié.",
+      "tip": null,
+      "maps_query": "Soprarno Suites, Via Maggio 35, Firenze"
+    },
+    {
+      "id": "antica-torre",
+      "name": "Antica Torre di Via Tornabuoni 1",
+      "category": "hotel",
+      "status": "hors-revolut",
+      "area": "Centre, bord de l'Arno",
+      "address": "Via de' Tornabuoni 1, 50123 Firenze",
+      "lat": 43.769688,
+      "lng": 11.250721,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": "Tripadvisor : à partir de 658 $ les 3 nuits.",
+      "why": "Petit-déjeuner et bar au coucher du soleil sur le toit, 4,8/5 sur 1 545 avis.",
+      "tip": null,
+      "maps_query": "Antica Torre di Via Tornabuoni 1, Firenze"
+    },
+    {
+      "id": "aeroport",
+      "name": "Aéroport de Florence Peretola (FLR)",
+      "category": "transport",
+      "status": "retenu",
+      "area": "Peretola",
+      "address": "Via del Termine 11, 50127 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": "Taxi : forfait 28 € vers le centre (+ suppléments bagages 1,10 €/pièce, nuit, dimanche). Tram T2 : 2 € (90 min).",
+      "why": null,
+      "tip": "Le tram T2 ne dessert pas l'Oltrarno : taxi conseillé pour l'Horto Convento.",
+      "maps_query": "Aeroporto di Firenze Peretola"
+    },
+    {
+      "id": "uffizi",
+      "name": "Galerie des Offices (Uffizi)",
+      "category": "sight",
+      "status": "retenu",
+      "area": "Centre",
+      "address": "Piazzale degli Uffizi 6, 50122 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": "+39 055 0354135",
+      "website": "https://www.uffizi.it",
+      "hours": "Mar–dim 8h15–18h30, fermé lundi",
+      "price": "Offices + Corridor de Vasari ≈ 43–47 €/pers.",
+      "why": "Botticelli, Léonard, Caravage.",
+      "tip": "Entrer à 8h15 et filer directement aux salles Botticelli.",
+      "maps_query": "Galleria degli Uffizi, Firenze",
+      "photo": {
+        "src": "photos/uffizi.jpg",
+        "credit": "Arek N.",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Florence%2C_Italy_-_panoramio_%28125%29.jpg"
+      }
+    },
+    {
+      "id": "corridoio-vasariano",
+      "name": "Corridor de Vasari",
+      "category": "sight",
+      "status": "retenu",
+      "area": "Offices → Ponte Vecchio → Boboli",
+      "address": "Accès par la Galerie des Offices",
+      "lat": null,
+      "lng": null,
+      "phone": "+39 055 0354135",
+      "website": "https://www.uffizi.it",
+      "hours": "Mar–dim, créneaux réservés",
+      "price": "Inclus dans le billet combiné Offices + Corridor",
+      "why": "Le passage privé des Médicis au-dessus du Ponte Vecchio, rouvert fin 2024.",
+      "tip": "Groupes de 25, créneau au moins 2 h après l'entrée aux Offices, billets nominatifs (pièce d'identité).",
+      "maps_query": "Corridoio Vasariano, Firenze",
+      "photo": {
+        "src": "photos/corridoio-vasariano.jpg",
+        "credit": "Ray in Manila",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Vasari_Corridor_Bridge%2C_Via_della_Ninna%2C_Florence.jpg"
+      }
+    },
+    {
+      "id": "brancacci",
+      "name": "Chapelle Brancacci",
+      "category": "sight",
+      "status": "retenu",
+      "area": "Piazza del Carmine (Oltrarno)",
+      "address": "Piazza del Carmine 14, 50124 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": "https://www.firenzecard.it",
+      "hours": "Lun, mer–sam 10h–17h ; dim 13h–17h ; fermé mardi",
+      "price": "≈ 10–15 €",
+      "why": "Les fresques de Masaccio, début de la Renaissance en peinture.",
+      "tip": "Réservation obligatoire sur firenzecard.it, créneaux de 30 min. Entrée distincte de l'église.",
+      "maps_query": "Cappella Brancacci, Piazza del Carmine, Firenze",
+      "photo": {
+        "src": "photos/brancacci.jpg",
+        "credit": "Masaccio",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Izokefalizm.jpg"
+      }
+    },
+    {
+      "id": "santo-spirito",
+      "name": "Basilique Santo Spirito",
+      "category": "sight",
+      "status": "retenu",
+      "area": "Santo Spirito",
+      "address": "Piazza Santo Spirito 30, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": "Gratuit",
+      "why": "L'église de Brunelleschi, souvent vide.",
+      "tip": null,
+      "maps_query": "Basilica di Santo Spirito, Firenze",
+      "photo": {
+        "src": "photos/santo-spirito.jpg",
+        "credit": "Lucarelli",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chiesa_Santo_Spirito%2C_Firenze.jpg"
+      }
+    },
+    {
+      "id": "accademia",
+      "name": "Galleria dell'Accademia (le David)",
+      "category": "sight",
+      "status": "retenu",
+      "area": "San Marco",
+      "address": "Via Ricasoli 58/60, 50122 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": "Mar–dim 8h15–18h50, fermé lundi",
+      "price": "16 € + 4 € de réservation",
+      "why": "Le David presque pour soi à l'ouverture.",
+      "tip": "Entrer à 8h15, une heure suffit.",
+      "maps_query": "Galleria dell'Accademia, Via Ricasoli 58, Firenze",
+      "photo": {
+        "src": "photos/accademia.jpg",
+        "credit": "Rhododendrites",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:David_at_the_Galleria_dell%27Accademia_%2861351%29.jpg"
+      }
+    },
+    {
+      "id": "san-marco",
+      "name": "Museo di San Marco",
+      "category": "sight",
+      "status": "retenu",
+      "area": "San Marco",
+      "address": "Piazza San Marco 3, 50121 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": "8h30–13h50 ; fermé lundi et certains dimanches (à vérifier pour le 20/12)",
+      "price": null,
+      "why": "Fresques de Fra Angelico dans les cellules des moines, l'Annonciation.",
+      "tip": "Le secret des Florentins, peu de monde.",
+      "maps_query": "Museo di San Marco, Firenze",
+      "photo": {
+        "src": "photos/san-marco.jpg",
+        "credit": "Sailko",
+        "license": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Firenze%2C_san_marco%2C_facciata_02.jpg"
+      }
+    },
+    {
+      "id": "annunziata",
+      "name": "Piazza Santissima Annunziata",
+      "category": "walk",
+      "status": "retenu",
+      "area": "San Marco",
+      "address": "Piazza della Santissima Annunziata, 50122 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "La place la plus harmonieuse, loggia de Brunelleschi.",
+      "tip": null,
+      "maps_query": "Piazza della Santissima Annunziata, Firenze",
+      "photo": {
+        "src": "photos/annunziata.jpg",
+        "credit": "Gryffindor, Marku1988",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Piazza_SS_Annunziata_Firenze_Apr_2008.jpg"
+      }
+    },
+    {
+      "id": "giardino-bardini",
+      "name": "Giardino Bardini",
+      "category": "walk",
+      "status": "retenu",
+      "area": "Oltrarno / San Niccolò",
+      "address": "Via de' Bardi 1r / Costa San Giorgio 2, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": "https://www.villabardini.it",
+      "hours": "Hiver ≈ 10h–16h (à vérifier), fermé 1er et dernier lundi du mois",
+      "price": "≈ 10 €",
+      "why": "Jardin en terrasses avec la plus belle vue sur le Dôme, plus calme que Boboli.",
+      "tip": null,
+      "maps_query": "Giardino Bardini, Firenze"
+    },
+    {
+      "id": "san-miniato",
+      "name": "San Miniato al Monte",
+      "category": "sight",
+      "status": "retenu",
+      "area": "Colline de San Miniato",
+      "address": "Via delle Porte Sante 34, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": "https://www.sanminiatoalmonte.it",
+      "hours": "Dimanche : messe en latin et chant grégorien à 17h30 (à revérifier)",
+      "price": "Gratuit",
+      "why": "Coucher de soleil sur toute la ville, sol au zodiaque, mosaïque d'or, chant grégorien des moines.",
+      "tip": "Monter par la Via del Monte alle Croci. Arriver 17h20, rester au fond : c'est un office.",
+      "maps_query": "San Miniato al Monte, Firenze",
+      "photo": {
+        "src": "photos/san-miniato.jpg",
+        "credit": "Benjamín Núñez González",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:San_Miniato_al_Monte%2C_exterior%2C_Florencia%2C_Italia%2C_2019_01_cropped.jpg"
+      }
+    },
+    {
+      "id": "ponte-santa-trinita",
+      "name": "Ponte Santa Trinita",
+      "category": "walk",
+      "status": "retenu",
+      "area": "Arno",
+      "address": "Ponte Santa Trinita, 50123 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "La plus belle vue sur le Ponte Vecchio illuminé, sans la cohue.",
+      "tip": null,
+      "maps_query": "Ponte Santa Trinita, Firenze",
+      "photo": {
+        "src": "photos/ponte-santa-trinita.jpg",
+        "credit": "Jay Stewart",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ponte_Santa_Trinita_seen_from_Ponte_Vecchio.jpg"
+      }
+    },
+    {
+      "id": "duomo",
+      "name": "Duomo (Santa Maria del Fiore)",
+      "category": "sight",
+      "status": "retenu",
+      "area": "Centre",
+      "address": "Piazza del Duomo, 50122 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "À voir presque désert le lundi vers 8h30.",
+      "tip": null,
+      "maps_query": "Duomo di Firenze",
+      "photo": {
+        "src": "photos/duomo.jpg",
+        "credit": "Gary Campbell-Hall",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg"
+      }
+    },
+    {
+      "id": "bargello",
+      "name": "Museo del Bargello",
+      "category": "sight",
+      "status": "plan-b",
+      "area": "Centre",
+      "address": "Via del Proconsolo 4, 50122 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": "8h15–18h50, fermé lundi",
+      "price": null,
+      "why": "Donatello, Michel-Ange, moins de monde. Plan B pluie.",
+      "tip": null,
+      "maps_query": "Museo Nazionale del Bargello, Firenze",
+      "photo": {
+        "src": "photos/bargello.jpg",
+        "credit": "MenkinAlRire",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Florence%2C_Bargello%2C_Sala_di_Donatello_%28detail%29.jpg"
+      }
+    },
+    {
+      "id": "mercato-natale-santa-croce",
+      "name": "Marché de Noël de Santa Croce",
+      "category": "walk",
+      "status": "retenu",
+      "area": "Santa Croce",
+      "address": "Piazza Santa Croce, 50122 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": "Ferme normalement le 20/12 (dates 2026 à confirmer)",
+      "price": null,
+      "why": "Ambiance de fin d'année, en passant seulement.",
+      "tip": null,
+      "maps_query": "Piazza Santa Croce, Firenze",
+      "photo": {
+        "src": "photos/mercato-natale-santa-croce.jpg",
+        "credit": "Chabe01",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Santa_Croce_-_Florence_%28IT52%29_-_2022-08-31_-_1.jpg"
+      }
+    },
+    {
+      "id": "teatro-maggio",
+      "name": "Teatro del Maggio Musicale Fiorentino",
+      "category": "sight",
+      "status": "option",
+      "area": "Porta al Prato",
+      "address": "Piazza Vittorio Gui 1, 50144 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": "https://www.maggiofiorentino.com",
+      "hours": "Sam. 19/12 : oratorio Elias de Mendelssohn ; dim. 20/12 : Les Contes d'Hoffmann",
+      "price": null,
+      "why": "Option mélomanes.",
+      "tip": null,
+      "maps_query": "Teatro del Maggio Musicale Fiorentino",
+      "photo": {
+        "src": "photos/teatro-maggio.jpg",
+        "credit": "Peaceray",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fondazione_Teatro_del_maggio_musicale_fiorentino%2C_Firenze_%28FI%29.jpg"
+      }
+    },
+    {
+      "id": "alla-vecchia-bettola",
+      "name": "Alla Vecchia Bettola",
+      "category": "restaurant",
+      "status": "retenu",
+      "area": "Piazza Tasso (Oltrarno)",
+      "address": "Viale Vasco Pratolini 3/5/7, 50124 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": "+39 055 224158",
+      "website": null,
+      "hours": "Mar–sam 12h–14h30 et 19h30–22h30 ; fermé dimanche et lundi",
+      "price": "Trattoria, prix de restaurant",
+      "why": "Institution florentine depuis 1979, longues tables en bois, fréquentée par des Florentins. Penne alla Bettola.",
+      "tip": "5 min de l'Horto Convento. Proposé pour le vendredi soir à la place d'Il Santo Bevitore.",
+      "maps_query": "Alla Vecchia Bettola, Viale Vasco Pratolini 3, Firenze"
+    },
+    {
+      "id": "sabatino",
+      "name": "Trattoria Sabatino",
+      "category": "restaurant",
+      "status": "plan-b",
+      "area": "Porta San Frediano",
+      "address": "Via Pisana 2r, 50143 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": "+39 055 225955",
+      "website": "http://www.trattoriasabatino.it",
+      "hours": "Lun–ven 12h–14h30 et 19h15–22h",
+      "price": "La trattoria la moins chère de Florence",
+      "why": "Cantine familiale depuis 1956, tables partagées, cuisine maison.",
+      "tip": "Pas de réservation : arriver tôt. Plan B du vendredi soir.",
+      "maps_query": "Trattoria Sabatino, Via Pisana 2r, Firenze"
+    },
+    {
+      "id": "il-santo-bevitore",
+      "name": "Il Santo Bevitore",
+      "category": "restaurant",
+      "status": "alternative",
+      "area": "Santo Spirito",
+      "address": "Via di Santo Spirito 64/66r, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": "Horaires contradictoires selon les sources : à vérifier",
+      "price": "≈ 50–60 €/pers.",
+      "why": "Ancienne remise éclairée à la bougie, cuisine toscane revisitée. Fréquenté autant par des visiteurs que des Florentins.",
+      "tip": "À réserver par téléphone.",
+      "maps_query": "Il Santo Bevitore, Via di Santo Spirito 64, Firenze"
+    },
+    {
+      "id": "il-santino",
+      "name": "Il Santino",
+      "category": "bar",
+      "status": "retenu",
+      "area": "Santo Spirito",
+      "address": "Via di Santo Spirito 60r, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": "Tous les jours 12h30–23h",
+      "price": null,
+      "why": "Minuscule cave en briques, petits vignerons toscans.",
+      "tip": "Sans réservation.",
+      "maps_query": "Il Santino, Via di Santo Spirito 60, Firenze"
+    },
+    {
+      "id": "da-burde",
+      "name": "Trattoria Da Burde",
+      "category": "restaurant",
+      "status": "option",
+      "area": "Peretola (près de l'aéroport)",
+      "address": "Via Pistoiese 154, 50145 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": "https://www.vinodaburde.com",
+      "hours": "Midi lun–sam ; le soir uniquement le vendredi ; fermé dimanche",
+      "price": "≈ 50 €/pers.",
+      "why": "Élue meilleure trattoria d'Italie deux années de suite par 50 Top Italy.",
+      "tip": "Option aventure pour le vendredi soir, en taxi directement depuis l'aéroport.",
+      "maps_query": "Trattoria Da Burde, Via Pistoiese 154, Firenze"
+    },
+    {
+      "id": "da-ruggero",
+      "name": "Trattoria Da Ruggero",
+      "category": "restaurant",
+      "status": "retenu",
+      "area": "Porta Romana",
+      "address": "Via Senese 89r, 50124 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": "+39 055 220542",
+      "website": "https://www.trattoriaruggero.it",
+      "hours": "Jeu–lun 12h–14h30 et 19h30–22h30 ; fermé mardi et mercredi",
+      "price": "≈ 35–45 €/pers.",
+      "why": "La trattoria familiale que les Florentins citent en premier : ribollita, arista, bollito.",
+      "tip": "Réserver par téléphone.",
+      "maps_query": "Trattoria Da Ruggero, Via Senese 89r, Firenze"
+    },
+    {
+      "id": "il-magazzino",
+      "name": "Il Magazzino",
+      "category": "restaurant",
+      "status": "plan-b",
+      "area": "Piazza della Passera",
+      "address": "Piazza della Passera, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Trattoria traditionnelle, tripes et lampredotto.",
+      "tip": null,
+      "maps_query": "Il Magazzino, Piazza della Passera, Firenze"
+    },
+    {
+      "id": "le-volpi-e-luva",
+      "name": "Le Volpi e l'Uva",
+      "category": "bar",
+      "status": "retenu",
+      "area": "Oltrarno, près du Ponte Vecchio",
+      "address": "Piazza dei Rossi 1r, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Petit bar à vins tenu par des passionnés.",
+      "tip": null,
+      "maps_query": "Le Volpi e l'Uva, Piazza dei Rossi 1, Firenze"
+    },
+    {
+      "id": "berbere",
+      "name": "Berberè",
+      "category": "restaurant",
+      "status": "retenu",
+      "area": "San Frediano",
+      "address": "Piazza de' Nerli, 50124 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": "Tous les jours (midi et soir)",
+      "price": null,
+      "why": "Pizza au levain.",
+      "tip": "Dîner simple du samedi.",
+      "maps_query": "Berberè, Piazza de' Nerli, Firenze"
+    },
+    {
+      "id": "brindellone",
+      "name": "I'Brindellone",
+      "category": "restaurant",
+      "status": "retenu",
+      "area": "San Frediano",
+      "address": "Piazza Piattellina, 50124 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Trattoria de quartier sans chichis, fréquentée par les habitants.",
+      "tip": "Réserver.",
+      "maps_query": "I'Brindellone, Piazza Piattellina, Firenze"
+    },
+    {
+      "id": "zeb",
+      "name": "Zeb",
+      "category": "restaurant",
+      "status": "retenu",
+      "area": "San Niccolò",
+      "address": "Via San Miniato 2r, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": "Midi tous les jours sauf mercredi (12h30–15h30)",
+      "price": null,
+      "why": "Une mère et son fils, comptoir façon bar à sushis, pâtes maison. Bib Gourmand Michelin.",
+      "tip": "Pas de réservation le midi : arriver à l'ouverture.",
+      "maps_query": "Zeb, Via San Miniato 2r, Firenze"
+    },
+    {
+      "id": "osteria-enoteca",
+      "name": "Osteria dell'Enoteca",
+      "category": "restaurant",
+      "status": "retenu (dîner des 5 ans)",
+      "area": "Via Romana (Oltrarno)",
+      "address": "Via Romana 70r, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": "+39 055 228 6018",
+      "website": null,
+      "hours": "Ven–lun 12h–14h30 et 19h–22h30 ; fermé mar–jeu",
+      "price": "≈ 80–100 €/pers. avec le vin",
+      "why": "Voûtes de briques, nappes blanches, viande au feu de bois, mur de vins.",
+      "tip": "Dire « È il nostro anniversario » en réservant.",
+      "maps_query": "Osteria dell'Enoteca, Via Romana 70r, Firenze"
+    },
+    {
+      "id": "degusteria-italiana",
+      "name": "Degusteria Italiana",
+      "category": "restaurant",
+      "status": "alternative",
+      "area": "Près des Offices",
+      "address": "Via Lambertesca 7r, 50122 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": "+39 055 493 9867",
+      "website": null,
+      "hours": "Tous les jours 12h–15h et 19h–22h30",
+      "price": "Menus 4 plats 70–125 € (truffe en saison)",
+      "why": "Neuf tables, service attentionné.",
+      "tip": "Alternative pour le dîner d'anniversaire.",
+      "maps_query": "Degusteria Italiana, Via Lambertesca 7r, Firenze"
+    },
+    {
+      "id": "saporium",
+      "name": "Saporium Firenze",
+      "category": "restaurant",
+      "status": "alternative",
+      "area": "San Niccolò",
+      "address": "Lungarno Benvenuto Cellini 63r, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": "+39 055 212933",
+      "website": "https://www.saporium.com/firenze",
+      "hours": "Mar–sam",
+      "price": "≈ 185 €/pers. (3 plats + cocktail)",
+      "why": "Étoilé Michelin, au pied de San Miniato.",
+      "tip": "Au-dessus du budget, fermé le dimanche.",
+      "maps_query": "Saporium Firenze, Lungarno Cellini 63r"
+    },
+    {
+      "id": "ditta-artigianale",
+      "name": "Ditta Artigianale",
+      "category": "cafe",
+      "status": "retenu",
+      "area": "Oltrarno",
+      "address": "Via dello Sprone 5r, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Torréfacteur, excellent café.",
+      "tip": null,
+      "maps_query": "Ditta Artigianale, Via dello Sprone 5r, Firenze"
+    },
+    {
+      "id": "s-forno",
+      "name": "S.Forno",
+      "category": "cafe",
+      "status": "retenu",
+      "area": "Santo Spirito",
+      "address": "Via Santa Monaca 3r, 50124 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": "≈ 7h30–19h30",
+      "price": null,
+      "why": "Boulangerie sous voûte, panini et gâteaux.",
+      "tip": null,
+      "maps_query": "S.Forno, Via Santa Monaca 3r, Firenze"
+    },
+    {
+      "id": "semel",
+      "name": "Semel",
+      "category": "restaurant",
+      "status": "retenu",
+      "area": "Sant'Ambrogio",
+      "address": "Piazza Lorenzo Ghiberti 44r, 50122 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": "Le midi",
+      "price": null,
+      "why": "Minuscules panini créatifs, debout, avec un verre de vin.",
+      "tip": null,
+      "maps_query": "Semel, Piazza Ghiberti 44r, Firenze"
+    },
+    {
+      "id": "nerbone",
+      "name": "Nerbone",
+      "category": "restaurant",
+      "status": "retenu",
+      "area": "Mercato Centrale",
+      "address": "Mercato Centrale (rez-de-chaussée), Piazza del Mercato Centrale, 50123 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": "Fermé le dimanche",
+      "price": null,
+      "why": "Le lampredotto, institution du marché.",
+      "tip": null,
+      "maps_query": "Nerbone, Mercato Centrale, Firenze"
+    },
+    {
+      "id": "gelateria-passera",
+      "name": "Gelateria della Passera",
+      "category": "cafe",
+      "status": "retenu",
+      "area": "Piazza della Passera",
+      "address": "Piazza della Passera 15, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Gelato artisanal, bacs couverts.",
+      "tip": null,
+      "maps_query": "Gelateria della Passera, Firenze"
+    },
+    {
+      "id": "sorbettiera",
+      "name": "La Sorbettiera",
+      "category": "cafe",
+      "status": "retenu",
+      "area": "Piazza Tasso",
+      "address": "Piazza Torquato Tasso 11, 50124 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Gelateria de quartier, près de l'Horto.",
+      "tip": null,
+      "maps_query": "La Sorbettiera, Piazza Tasso 11, Firenze"
+    },
+    {
+      "id": "pitti-gola",
+      "name": "Pitti Gola e Cantina",
+      "category": "bar",
+      "status": "retenu",
+      "area": "Piazza Pitti",
+      "address": "Piazza Pitti 16, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Bar à vins, belle sélection.",
+      "tip": null,
+      "maps_query": "Pitti Gola e Cantina, Piazza Pitti 16, Firenze"
+    },
+    {
+      "id": "robiglio",
+      "name": "Robiglio",
+      "category": "cafe",
+      "status": "retenu",
+      "area": "Centre",
+      "address": "Via dei Tosinghi 11r, 50123 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Chocolat chaud épais de l'hiver florentin.",
+      "tip": null,
+      "maps_query": "Robiglio, Via dei Tosinghi 11r, Firenze"
+    },
+    {
+      "id": "scuola-del-cuoio",
+      "name": "Scuola del Cuoio",
+      "category": "shop",
+      "status": "retenu",
+      "area": "Santa Croce",
+      "address": "Cloître de la basilique Santa Croce, Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Cuir de qualité, à la place des étals de San Lorenzo.",
+      "tip": null,
+      "maps_query": "Scuola del Cuoio, Firenze"
+    },
+    {
+      "id": "giannini",
+      "name": "Giulio Giannini e Figlio",
+      "category": "shop",
+      "status": "retenu",
+      "area": "Piazza Pitti",
+      "address": "Piazza Pitti, 50125 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Papier marbré, papeterie historique.",
+      "tip": null,
+      "maps_query": "Giulio Giannini e Figlio, Piazza Pitti, Firenze"
+    },
+    {
+      "id": "officina-smn",
+      "name": "Officina Profumo-Farmaceutica di Santa Maria Novella",
+      "category": "shop",
+      "status": "retenu",
+      "area": "Santa Maria Novella",
+      "address": "Via della Scala 16, 50123 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Pharmacie historique, parfums et savons.",
+      "tip": null,
+      "maps_query": "Officina Profumo-Farmaceutica di Santa Maria Novella"
+    },
+    {
+      "id": "locale-firenze",
+      "name": "Locale Firenze",
+      "category": "bar",
+      "status": "retiré",
+      "area": "Santa Croce",
+      "address": "Via delle Seggiole 12r, 50122 Firenze",
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Retiré : bar branché et cher, pas assez local.",
+      "tip": null,
+      "maps_query": "Locale Firenze, Via delle Seggiole 12r"
+    },
+    {
+      "lat": null,
+      "lng": null,
+      "phone": "+39 055 239 6096",
+      "website": null,
+      "hours": "Selon une guide : 9h–20h, fermé le dimanche (à revérifier).",
+      "price": null,
+      "id": "fratellini",
+      "name": "I Fratellini",
+      "category": "restaurant",
+      "status": "option",
+      "area": "Centre (près de la Signoria)",
+      "address": "Via dei Cimatori 38R, 50122 Firenze",
+      "why": "La schiacciata (focaccia garnie) au meilleur rapport qualité-prix selon Francesca. Conseil de Francesca, une amie qui a vécu près de Florence.",
+      "tip": "Minuscule comptoir, on mange debout ou on emporte. Bonne idée pour un dîner dans la chambre s'il fait froid.",
+      "maps_query": "I Fratellini, Via dei Cimatori 38R, Firenze"
+    },
+    {
+      "lat": null,
+      "lng": null,
+      "phone": "+39 055 588226",
+      "website": null,
+      "hours": "Midi et soir ; fermé le dimanche selon une source (à revérifier).",
+      "price": null,
+      "id": "perseus",
+      "name": "Perseus",
+      "category": "restaurant",
+      "status": "retenu",
+      "area": "Piazza della Libertà (nord du centre)",
+      "address": "Viale Don Giovanni Minzoni 10R, 50129 Firenze",
+      "why": "La bistecca alla fiorentina, servie sur planche, dans une salle fréquentée par les Florentins. Conseil de Francesca, une amie qui a vécu près de Florence.",
+      "tip": "Réserver à l'avance, c'est indispensable. ≈ 35 min à pied de l'Horto : prendre un taxi. Demander « quanto al chilo ? ».",
+      "maps_query": "Ristorante Perseus, Viale Don Minzoni 10, Firenze"
+    },
+    {
+      "lat": null,
+      "lng": null,
+      "phone": "+39 055 472475",
+      "website": null,
+      "hours": "Selon des annuaires : tous les jours 12h30–15h et 18h30–22h30 (à revérifier).",
+      "price": null,
+      "id": "da-tito",
+      "name": "Antica Trattoria da Tito",
+      "category": "restaurant",
+      "status": "retenu",
+      "area": "San Marco",
+      "address": "Via San Gallo 112R, 50129 Firenze",
+      "why": "Cuisine florentine traditionnelle, des primi aux desserts. « Absolument à réserver » selon Francesca. Conseil de Francesca, une amie qui a vécu près de Florence.",
+      "tip": "À 10 min à pied du Museo di San Marco : parfait pour le déjeuner du dimanche. Numéro trouvé sur une seule source, à vérifier.",
+      "maps_query": "Antica Trattoria da Tito, Via San Gallo 112, Firenze"
+    },
+    {
+      "lat": null,
+      "lng": null,
+      "phone": "+39 055 265 8376",
+      "website": "https://www.palazzoguadagni.com/loggia-roof-bar",
+      "hours": "Horaires contradictoires selon les sources : à vérifier sur le site. Ouvert toute l'année (couvert et chauffé l'hiver).",
+      "price": null,
+      "id": "loggia-roof-bar",
+      "name": "Loggia Roof Bar (Hotel Palazzo Guadagni)",
+      "category": "bar",
+      "status": "retenu",
+      "area": "Santo Spirito",
+      "address": "Piazza Santo Spirito 9, 50125 Firenze",
+      "why": "L'apéritif sur la loggia Renaissance, vue sur les toits et Santo Spirito. Francesca y est allée avec Pierre. Conseil de Francesca, une amie qui a vécu près de Florence.",
+      "tip": "Réservation obligatoire sur leur site. Par l'entrée principale, suivre l'hôtel et prendre l'ascenseur jusqu'au dernier étage.",
+      "maps_query": "Loggia Roof Bar, Palazzo Guadagni, Piazza Santo Spirito 9, Firenze"
+    },
+    {
+      "lat": null,
+      "lng": null,
+      "phone": null,
+      "website": null,
+      "hours": "Toujours accessible.",
+      "price": "Gratuit",
+      "id": "piazzale-michelangelo",
+      "name": "Piazzale Michelangelo",
+      "category": "walk",
+      "status": "retenu",
+      "area": "Colline de San Miniato",
+      "address": "Piazzale Michelangelo, 50125 Firenze",
+      "why": "Toute Florence d'en haut, superbe au coucher du soleil. Touristique et très fréquenté, mais ça vaut la montée. Conseil de Francesca, une amie qui a vécu près de Florence.",
+      "tip": "On y passe en montant vers San Miniato, 10 min plus haut et bien plus calme.",
+      "maps_query": "Piazzale Michelangelo, Firenze"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-18",
+      "label": "Ven. 18",
+      "title": "Arrivée, premier dîner",
+      "steps": [
+        {
+          "time": "18:05",
+          "place_id": "aeroport",
+          "title": "Atterrissage à Peretola",
+          "note": "Bagage cabine : dehors vers 18h30."
+        },
+        {
+          "time": "18:30",
+          "place_id": "horto-convento",
+          "title": "Taxi jusqu'à l'hôtel",
+          "note": "≈ 20 min, forfait ≈ 28–32 €."
+        },
+        {
+          "time": "20:15",
+          "place_id": null,
+          "title": "À pied par Borgo San Frediano",
+          "note": "Le vrai Florence du soir."
+        },
+        {
+          "time": "20:30",
+          "place_id": "il-santino",
+          "title": "Un verre au comptoir",
+          "note": "Sans réservation."
+        },
+        {
+          "time": "21:00",
+          "place_id": "alla-vecchia-bettola",
+          "title": "Dîner",
+          "note": "Plan B : Sabatino (sans réservation).",
+          "alternatives": [
+            "sabatino",
+            "il-santo-bevitore",
+            "da-burde"
+          ],
+          "highlight": true
+        },
+        {
+          "time": "22:45",
+          "place_id": "ponte-santa-trinita",
+          "title": "Le Ponte Vecchio de nuit",
+          "note": "La plus belle vue, sans la foule."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "label": "Sam. 19",
+      "title": "Les Offices sans la foule, puis l'Oltrarno",
+      "steps": [
+        {
+          "time": "07:45",
+          "place_id": null,
+          "title": "Marche le long de l'Arno",
+          "note": "Café debout au comptoir en route."
+        },
+        {
+          "time": "08:15",
+          "place_id": "uffizi",
+          "title": "Galerie des Offices à l'ouverture",
+          "note": "Botticelli d'abord."
+        },
+        {
+          "time": "10:30",
+          "place_id": "corridoio-vasariano",
+          "title": "Corridor de Vasari",
+          "note": "Sortie côté Boboli.",
+          "highlight": true
+        },
+        {
+          "time": "11:30",
+          "place_id": null,
+          "title": "Via Romana jusqu'à Porta Romana",
+          "note": "Artisans et antiquaires."
+        },
+        {
+          "time": "12:30",
+          "place_id": "da-ruggero",
+          "title": "Déjeuner",
+          "note": "Réservé. Plan rapide : schiacciata chez I Fratellini.",
+          "alternatives": [
+            "fratellini"
+          ]
+        },
+        {
+          "time": "14:30",
+          "place_id": "santo-spirito",
+          "title": "Piazza della Passera, Via Maggio, Santo Spirito",
+          "note": null
+        },
+        {
+          "time": "15:30",
+          "place_id": "brancacci",
+          "title": "Chapelle Brancacci",
+          "note": "Créneau de 30 min réservé."
+        },
+        {
+          "time": "16:30",
+          "place_id": null,
+          "title": "Coucher de soleil sur l'Arno",
+          "note": "Puis pause à l'hôtel."
+        },
+        {
+          "time": "19:30",
+          "place_id": "loggia-roof-bar",
+          "title": "Apéritif sur les toits",
+          "note": "Réservation obligatoire. Plan B : Le Volpi e l'Uva.",
+          "alternatives": [
+            "le-volpi-e-luva"
+          ]
+        },
+        {
+          "time": "20:45",
+          "place_id": "perseus",
+          "title": "Bistecca alla fiorentina",
+          "note": "À réserver. Taxi conseillé (≈ 35 min à pied). Plus simple : Berberè ou I'Brindellone.",
+          "alternatives": [
+            "berbere",
+            "brindellone"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "label": "Dim. 20",
+      "title": "Le David, les collines, le dîner des 5 ans",
+      "steps": [
+        {
+          "time": "08:15",
+          "place_id": "accademia",
+          "title": "Le David à l'ouverture",
+          "note": "Taxi conseillé depuis l'Horto (≈ 28 min à pied)."
+        },
+        {
+          "time": "09:30",
+          "place_id": "san-marco",
+          "title": "Museo di San Marco",
+          "note": "Vérifier l'ouverture ce dimanche."
+        },
+        {
+          "time": "11:00",
+          "place_id": "annunziata",
+          "title": "Piazza Santissima Annunziata",
+          "note": "Puis Via San Gallo, 10 min."
+        },
+        {
+          "time": "12:15",
+          "place_id": "da-tito",
+          "title": "Déjeuner florentin",
+          "note": "À réserver. Puis ≈ 30 min à pied jusqu'au Giardino Bardini.",
+          "alternatives": [
+            "zeb"
+          ]
+        },
+        {
+          "time": "14:15",
+          "place_id": "giardino-bardini",
+          "title": "Giardino Bardini",
+          "note": null
+        },
+        {
+          "time": "15:45",
+          "place_id": null,
+          "title": "Via del Monte alle Croci",
+          "note": "Ruelle bordée d'oliviers."
+        },
+        {
+          "time": "16:15",
+          "place_id": "piazzale-michelangelo",
+          "title": "Coucher de soleil au Piazzale Michelangelo",
+          "note": "Vers 16h40. Du monde, mais la vue en vaut la peine."
+        },
+        {
+          "time": "16:55",
+          "place_id": "san-miniato",
+          "title": "San Miniato, à la tombée de la nuit",
+          "note": "10 min plus haut, la même vue au calme."
+        },
+        {
+          "time": "17:30",
+          "place_id": "san-miniato",
+          "title": "Messe chantée en grégorien",
+          "note": "Horaire à revérifier.",
+          "highlight": true
+        },
+        {
+          "time": "18:30",
+          "place_id": null,
+          "title": "Descente vers San Niccolò, taxi à l'hôtel",
+          "note": null
+        },
+        {
+          "time": "20:30",
+          "place_id": "osteria-enoteca",
+          "title": "Dîner des 5 ans",
+          "note": "Le soir de nos 5 ans.",
+          "alternatives": [
+            "degusteria-italiana",
+            "saporium"
+          ],
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "label": "Lun. 21",
+      "title": "Dernier café et départ",
+      "steps": [
+        {
+          "time": "07:30",
+          "place_id": "horto-convento",
+          "title": "Valises à la réception",
+          "note": "Réserver le taxi de 9h30 la veille."
+        },
+        {
+          "time": "07:45",
+          "place_id": "ditta-artigianale",
+          "title": "Café et cornetto",
+          "note": null
+        },
+        {
+          "time": "08:15",
+          "place_id": "duomo",
+          "title": "Ponte Vecchio, Signoria, Duomo presque déserts",
+          "note": "La photo à deux sans personne.",
+          "highlight": true
+        },
+        {
+          "time": "09:00",
+          "place_id": "horto-convento",
+          "title": "Retour à l'hôtel en taxi",
+          "note": null
+        },
+        {
+          "time": "09:30",
+          "place_id": "aeroport",
+          "title": "Taxi pour l'aéroport",
+          "note": "Arrivée vers 10h00, vol à 11h30."
+        }
+      ]
+    }
+  ],
+  "reservations": [
+    {
+      "id": "r-hotel",
+      "place_id": "horto-convento",
+      "label": "Hôtel (3 nuits)",
+      "date": "2026-12-18",
+      "time": null,
+      "how": "Revolut Stays, payer avec les points ; puis confirmation par e-mail. Reconfirmer par e-mail une semaine avant (vers le 11 déc.).",
+      "status": "fait",
+      "confirmation": null
+    },
+    {
+      "id": "r-uffizi",
+      "place_id": "uffizi",
+      "label": "Offices + Corridor de Vasari",
+      "date": "2026-12-19",
+      "time": "08:15 / ≈ 10:30",
+      "how": "uffizi.it (billets nominatifs)",
+      "status": "à faire",
+      "confirmation": null
+    },
+    {
+      "id": "r-brancacci",
+      "place_id": "brancacci",
+      "label": "Chapelle Brancacci",
+      "date": "2026-12-19",
+      "time": "15:30",
+      "how": "firenzecard.it",
+      "status": "à faire",
+      "confirmation": null
+    },
+    {
+      "id": "r-accademia",
+      "place_id": "accademia",
+      "label": "Galleria dell'Accademia",
+      "date": "2026-12-20",
+      "time": "08:15",
+      "how": "Site officiel du musée",
+      "status": "à faire",
+      "confirmation": null
+    },
+    {
+      "id": "r-vendredi",
+      "place_id": "alla-vecchia-bettola",
+      "label": "Dîner du vendredi",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "how": "Téléphone +39 055 224158",
+      "status": "à faire",
+      "confirmation": null
+    },
+    {
+      "id": "r-ruggero",
+      "place_id": "da-ruggero",
+      "label": "Déjeuner Da Ruggero",
+      "date": "2026-12-19",
+      "time": "12:30",
+      "how": "Téléphone +39 055 220542",
+      "status": "à faire",
+      "confirmation": null
+    },
+    {
+      "id": "r-enoteca",
+      "place_id": "osteria-enoteca",
+      "label": "Dîner des 5 ans",
+      "date": "2026-12-20",
+      "time": "20:30",
+      "how": "Téléphone +39 055 228 6018",
+      "status": "à faire",
+      "confirmation": null
+    },
+    {
+      "id": "r-loggia",
+      "place_id": "loggia-roof-bar",
+      "label": "Apéritif au Loggia Roof Bar",
+      "date": "2026-12-19",
+      "time": "19:30",
+      "how": "Site palazzoguadagni.com",
+      "status": "à faire",
+      "confirmation": null
+    },
+    {
+      "id": "r-perseus",
+      "place_id": "perseus",
+      "label": "Dîner bistecca chez Perseus",
+      "date": "2026-12-19",
+      "time": "20:45",
+      "how": "Téléphone +39 055 588226",
+      "status": "à faire",
+      "confirmation": null
+    },
+    {
+      "id": "r-tito",
+      "place_id": "da-tito",
+      "label": "Déjeuner Da Tito",
+      "date": "2026-12-20",
+      "time": "12:15",
+      "how": "Téléphone (numéro à vérifier)",
+      "status": "à faire",
+      "confirmation": null
+    }
+  ],
+  "transport": {
+    "taxi_phones": [
+      {
+        "name": "SoCoTa",
+        "phone": "+39 055 4242",
+        "app": "AppTaxi"
+      },
+      {
+        "name": "CoTaFi",
+        "phone": "+39 055 4390",
+        "app": "TaxiMove"
+      }
+    ],
+    "taxi_prices": "Prise en charge 3,60 € (min. 5,50 €) ; dimanche et fériés 5,80 € ; nuit 22h–6h 7,30 € ; appel +2,20 € ; course en centre ≈ 8–15 € ; aéroport ↔ centre forfait 28 € + suppléments.",
+    "taxi_ranks": "Gare Santa Maria Novella, Piazza della Repubblica, Piazza Santa Croce, Piazza San Marco. On ne hèle pas un taxi dans la rue.",
+    "bus_tram": "Ticket 90 min 2 € (3 € à bord en espèces). Tram T2 utile surtout pour l'aéroport. Pas de métro.",
+    "walking": "Le centre fait ≈ 2 km d'un bout à l'autre : presque tout se fait à pied.",
+    "taxi_apps": "AppTaxi et TaxiMove : réserver, suivre le taxi sur la carte, choisir la taille de voiture, payer dans l'appli. Confirmé par Francesca.",
+    "delivery_apps": "Pour manger dans la chambre : Uber Eats, Deliveroo, Glovo, Just Eat (à installer avant de partir)."
+  },
+  "phrases": [
+    {
+      "it": "Vorrei prenotare un tavolo per due, alle venti e trenta.",
+      "fr": "Je voudrais réserver une table pour deux, à 20h30."
+    },
+    {
+      "it": "È il nostro anniversario.",
+      "fr": "C'est notre anniversaire."
+    },
+    {
+      "it": "Due caffè al banco, per favore.",
+      "fr": "Deux cafés au comptoir, s'il vous plaît."
+    },
+    {
+      "it": "Quanto al chilo?",
+      "fr": "Combien le kilo ? (bistecca)"
+    },
+    {
+      "it": "Il conto, per favore.",
+      "fr": "L'addition, s'il vous plaît."
+    }
+  ],
+  "traps": [
+    {
+      "no": "Restaurants des grandes places, rabatteurs et menus en photo",
+      "yes": "Une trattoria avec une carte courte, en italien"
+    },
+    {
+      "no": "La file devant All'Antico Vinaio",
+      "yes": "Une schiacciata chez I Fratellini, un panino chez Semel ou un lampredotto chez Nerbone"
+    },
+    {
+      "no": "Le cuir des étals de San Lorenzo et du Mercato del Porcellino",
+      "yes": "Scuola del Cuoio ou les ateliers de l'Oltrarno"
+    },
+    {
+      "no": "Le café assis Piazza della Signoria",
+      "yes": "Au comptoir, « al banco »"
+    },
+    {
+      "no": "La bistecca au poids sans prix annoncé",
+      "yes": "Demander « quanto al chilo ? »"
+    },
+    {
+      "no": "Le gelato en montagnes fluo",
+      "yes": "Bacs couverts, couleurs naturelles"
+    },
+    {
+      "no": "Les chauffeurs qui abordent à l'aéroport",
+      "yes": "Taxis blancs de la file officielle"
+    },
+    {
+      "no": "Sac ouvert, téléphone dans la poche arrière dans la foule (surtout au Porcellino)",
+      "yes": "Sac fermé porté devant soi, partout en ville"
+    }
+  ],
+  "open_questions": [],
+  "decisions": [
+    "Dîner des 5 ans : dimanche 20 à l'Osteria dell'Enoteca.",
+    "Vendredi soir : Alla Vecchia Bettola, Sabatino en plan B.",
+    "Hôtel : Horto Convento réservé, petit-déjeuner inclus.",
+    "Locale Firenze : reste retiré.",
+    "Photos : photos libres de droits (Wikimedia Commons), une par lieu, mises en cache pour le hors ligne."
+  ]
+}
