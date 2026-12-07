@@ -14,6 +14,7 @@ Le dossier de passation pour continuer le projet dans Claude Code.
 
 `index.html`, `app.js`, `styles.css`, `sw.js`, `manifest.webmanifest`, `icons/`, `photos/` : une PWA sans build ni dépendance, qui lit `data/trip.json`.
 
+- En ligne : https://lihoupierre-web.github.io/florence-5-ans/ (GitHub Pages, branche `main`)
 - Essayer en local : `python3 -m http.server 8000` dans ce dossier, puis http://localhost:8000
 - Après chaque modification mise en ligne, changer `VERSION` dans `sw.js` pour que le téléphone récupère la nouvelle version.
 - Photos : Wikimedia Commons, crédits et licences dans `trip.json` (champ `photo`) et dans l'écran Infos.
