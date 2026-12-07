@@ -564,7 +564,10 @@
       "price": null,
       "why": "Minuscule cave en briques, petits vignerons toscans.",
       "tip": "Sans réservation.",
-      "maps_query": "Il Santino, Via di Santo Spirito 60, Firenze"
+      "maps_query": "Il Santino, Via di Santo Spirito 60, Firenze",
+      "dishes": [
+        "vino"
+      ]
     },
     {
       "id": "da-burde",
@@ -641,7 +644,10 @@
       "price": null,
       "why": "Petit bar à vins tenu par des passionnés.",
       "tip": null,
-      "maps_query": "Le Volpi e l'Uva, Piazza dei Rossi 1, Firenze"
+      "maps_query": "Le Volpi e l'Uva, Piazza dei Rossi 1, Firenze",
+      "dishes": [
+        "vino"
+      ]
     },
     {
       "id": "berbere",
@@ -884,7 +890,10 @@
       "price": null,
       "why": "Bar à vins, belle sélection.",
       "tip": null,
-      "maps_query": "Pitti Gola e Cantina, Piazza Pitti 16, Firenze"
+      "maps_query": "Pitti Gola e Cantina, Piazza Pitti 16, Firenze",
+      "dishes": [
+        "vino"
+      ]
     },
     {
       "id": "robiglio",
@@ -1046,7 +1055,10 @@
         "credit": "sailko",
         "license": "CC BY-SA 3.0",
         "source": "https://commons.wikimedia.org/wiki/File:Palazzo_guadagni%2C_firenze.JPG"
-      }
+      },
+      "dishes": [
+        "aperitivo"
+      ]
     },
     {
       "lat": null,
@@ -1632,6 +1644,39 @@
         "credit": "Lemone",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg"
+      }
+    },
+    {
+      "id": "vino",
+      "name": "Vin toscan",
+      "fr": "Au verre, au comptoir : Chianti Classico, Brunello, petits vignerons.",
+      "photo": {
+        "src": "photos/plats/vino.jpg",
+        "credit": "André Karwath aka Aka",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Wine_Glass.jpg"
+      }
+    },
+    {
+      "id": "tagliere",
+      "name": "Tagliere",
+      "fr": "Planche de charcuterie et de fromages toscans, pour accompagner le vin.",
+      "photo": {
+        "src": "photos/plats/tagliere.jpg",
+        "credit": "Albarubescens",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tagliere_toscano.jpg"
+      }
+    },
+    {
+      "id": "aperitivo",
+      "name": "Aperitivo",
+      "fr": "Un verre avant le dîner. Le Negroni est né à Florence.",
+      "photo": {
+        "src": "photos/plats/aperitivo.jpg",
+        "credit": "Desdealbert00",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%C3%B3ctel_Negroni_Campari.jpg"
       }
     }
   ]

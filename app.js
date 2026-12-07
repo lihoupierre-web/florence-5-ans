@@ -232,7 +232,7 @@ function openPlace(id) {
       <h2 id="sheet-title">${esc(p.name)}${resaTag(p)}</h2>
       ${p.why ? `<p class="sub">${esc(p.why)}</p>` : ""}
       <div class="acts">
-        ${act(l.walk, "walk", "À pied", true)}${act(l.maps, "map", "Carte")}${act(l.google, "star", "Avis")}
+        ${act(l.walk, "walk", "À pied", true)}${act(l.maps, "map", "Carte")}${act(l.google, "star", "Photos, avis")}
         ${p.phone ? act(telHref(p.phone), "phone", "Appeler") : ""}${p.website ? act(esc(p.website), "web", "Site") : ""}
         ${apple ? act(l.apple, "apple", "Plans") : ""}
       </div>
