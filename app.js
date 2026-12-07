@@ -11,24 +11,41 @@ const store = {
 
 let T; // le contenu de trip.json
 let placeById = {};
-const ui = { day: null, cat: "all", q: "" };
+const ui = { cat: "all", q: "" };
 
-const ICON = {
-  map: '<svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
-  walk: '<svg viewBox="0 0 24 24"><circle cx="13" cy="4" r="2"/><path d="M10 22l2-7 3 3v4M9 12l2-4 4 2 2 3M11 8l-3 2-1 4"/></svg>',
-  search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',
-  phone: '<svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>',
-  web: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',
-  copy: '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>',
-  apple: '<svg viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg>',
+const PATHS = {
+  walk: '<circle cx="13" cy="4" r="2"/><path d="M9 20l3-6 3 3v4M6 12l3-4 4 1 3 4M12 14l-1-5"/>',
+  map: '<path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4zM8 2v16M16 6v16"/>',
+  pin: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+  star: '<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>',
+  phone: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>',
+  web: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>',
+  apple: '<path d="M12 2l7 19-7-4-7 4z"/>',
+  clock: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+  tag: '<path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1"/>',
+  info: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>',
+  chev: '<path d="M9 18l6-6-6-6"/>',
+  close: '<path d="M18 6L6 18M6 6l12 12"/>',
+  restaurant: '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/>',
+  bar: '<path d="M8 22h8M12 15v7M17 2H7l-1 6a6 6 0 0 0 12 0z"/>',
+  cafe: '<path d="M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4ZM6 2v2M10 2v2M14 2v2"/>',
+  shop: '<path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/>',
+  hotel: '<path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/>',
+  sight: '<path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l9 5H3z"/>',
+  transport: '<path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>',
+  arrow: '<path d="M5 12h14M12 5l7 7-7 7"/>',
 };
+const ic = (n) => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${PATHS[n] || PATHS.pin}</svg>`;
+const catIcon = (p) => ic(p ? p.category : "walk");
 const CHECK = '<svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>';
 
 // ---------- Dates (heure de Florence) ----------
 const romeDate = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Rome" }).format(new Date());
 const romeTime = () => new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Rome", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date());
 const daysUntil = (iso) => Math.round((Date.parse(iso) - Date.parse(romeDate())) / 86400000);
-const fmtDate = (iso) => new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" }).format(new Date(iso + "T00:00:00Z"));
+const fmt = (iso, o) => new Intl.DateTimeFormat("fr-FR", { ...o, timeZone: "UTC" }).format(new Date(iso + "T00:00:00Z"));
+const fmtDate = (iso) => fmt(iso, { weekday: "long", day: "numeric", month: "long" });
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 // ---------- Liens ----------
 const telHref = (p) => "tel:" + p.replace(/[^\d+]/g, "");
@@ -49,58 +66,72 @@ function setHeader(eyebrow, title) {
   document.title = title === "Florence" ? T.trip.title : `${title} · Florence`;
 }
 
-function stepHtml(s, nowIdx, i) {
-  const p = placeById[s.place_id];
+// Pastille de réservation ; dans le programme, seulement si la réservation est pour ce jour-là.
+function resaTag(p, date) {
+  const r = p && T.reservations.find((x) => x.place_id === p.id && (!date || x.date === date));
+  if (!r) return "";
+  return resaState(r).done ? ' <span class="tag ok">Réservé</span>' : ' <span class="tag">À réserver</span>';
+}
+const altsHtml = (s) => {
   const alts = (s.alternatives || []).map((id) => placeById[id]).filter(Boolean);
-  const cls = ["step", s.highlight && "fort", i === nowIdx && "now"].filter(Boolean).join(" ");
-  return `<li class="${cls}">
-    <time>${esc(s.time)}</time>
-    <div class="step-body">
-      ${i === nowIdx ? '<span class="now-tag">En ce moment</span>' : ""}
-      <h3>${esc(s.title)}</h3>
+  return alts.length ? `<div class="alts">Sinon ${alts.map((a) => `<button data-place="${esc(a.id)}">${esc(a.name)}</button>`).join("")}</div>` : "";
+};
+
+// Étape mise en avant (en ce moment, ou moment fort) : grande carte avec photo.
+function heroHtml(s, now) {
+  const p = placeById[s.place_id];
+  const place = p && !s.title.includes(p.name) ? `<p class="place">${esc(p.name)}</p>` : "";
+  return `<li class="hero${now ? " now" : ""}">
+    ${p?.photo ? `<img src="${esc(p.photo.src)}" alt="">` : ""}
+    <div class="hero-in">
+      <p class="hero-k">${esc(s.time)} · ${now ? "En ce moment" : "Moment fort"}</p>
+      <h3>${esc(s.title)}${resaTag(p, s.date)}</h3>${place}
       ${s.note ? `<p class="note">${esc(s.note)}</p>` : ""}
-      ${p ? `<button class="place-link" data-place="${esc(p.id)}">${ICON.map.replace("<svg", '<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"')} ${esc(p.name)}</button>` : ""}
-      ${alts.length ? `<div class="alts">Sinon :${alts.map((a) => `<button data-place="${esc(a.id)}">${esc(a.name)}</button>`).join("")}</div>` : ""}
-    </div>
-  </li>`;
+      ${p ? `<div class="hero-go"><a class="pill dark" href="${links(p).walk}" target="_blank" rel="noopener">${ic("walk")} À pied</a><button class="pill" data-place="${esc(p.id)}">${ic("info")} Détails</button></div>` : ""}
+      ${altsHtml(s)}
+    </div></li>`;
 }
 
-function dayHtml(day, live) {
-  let nowIdx = -1;
-  if (live) {
-    const t = romeTime();
-    day.steps.forEach((s, i) => { if (s.time <= t) nowIdx = i; });
-  }
-  return `<div class="day-head"><p class="eyebrow">${esc(day.label)} · ${esc(fmtDate(day.date))}</p><h2>${esc(day.title)}</h2></div>
-    <ol class="timeline">${day.steps.map((s, i) => stepHtml(s, nowIdx, i)).join("")}</ol>`;
+function rowHtml(s) {
+  const p = placeById[s.place_id];
+  const thumb = p?.photo ? `<img class="thumb" src="${esc(p.photo.src)}" alt="" loading="lazy">` : `<span class="thumb">${catIcon(p)}</span>`;
+  const sub = [p && !s.title.includes(p.name) ? p.name : "", s.note].filter(Boolean).map(esc).join(" · ");
+  const inner = `${thumb}<span class="row-tx"><span class="row-h">${esc(s.time)}</span><span class="row-n">${esc(s.title)}${resaTag(p, s.date)}</span>${sub ? `<span class="row-p">${sub}</span>` : ""}</span>`;
+  return `<li>${p ? `<button class="row" data-place="${esc(p.id)}">${inner}${ic("chev")}</button>` : `<div class="row">${inner}</div>`}${altsHtml(s)}</li>`;
 }
+const stepHtml = (s, now) => (now || s.highlight ? heroHtml(s, now) : rowHtml(s));
 
 // ---------- Écrans ----------
-function viewToday() {
-  const today = romeDate();
-  const live = T.days.find((d) => d.date === today);
-  const day = live || T.days[0];
-  const n = daysUntil(T.trip.start);
+// Aujourd'hui et le programme ne font qu'un écran : les pastilles changent de jour.
+function viewDay(dateArg) {
+  const live = T.days.find((d) => d.date === romeDate());
+  const day = T.days.find((d) => d.date === dateArg) || live || T.days[0];
+  const i = T.days.indexOf(day);
+  setHeader(`Jour ${i + 1} sur ${T.days.length}`, cap(fmt(day.date, { weekday: "long", day: "numeric" })));
+
   let banner = "";
+  const n = daysUntil(T.trip.start);
   if (!live && n > 0) {
     const todo = T.reservations.filter((r) => !resaState(r).done).length;
-    banner = `<div class="banner"><b>Départ dans ${n} jour${n > 1 ? "s" : ""}</b>
-      <span>Vol de ${esc(T.trip.arrival.from)} : arrivée le ${esc(fmtDate(T.trip.arrival.date))} à ${esc(T.trip.arrival.time)}.</span>
-      ${todo ? `<a href="#resas">${todo} réservation${todo > 1 ? "s" : ""} encore à faire</a>` : ""}</div>`;
-  } else if (!live) {
-    banner = `<div class="banner"><b>Le voyage est passé</b><span>Voici le premier jour, pour le souvenir.</span></div>`;
+    banner = `<a class="banner" href="#resas"><span><b>Départ dans ${n} jour${n > 1 ? "s" : ""}</b>
+      <span>Arrivée le ${esc(fmt(T.trip.arrival.date, { weekday: "short", day: "numeric" }))} à ${esc(T.trip.arrival.time)}${todo ? ` · ${todo} réservation${todo > 1 ? "s" : ""} à faire` : ""}</span></span>${ic("chev")}</a>`;
   }
-  setHeader(live ? "Aujourd'hui" : "Premier jour", "Florence");
-  return `${banner}${dayHtml(day, !!live)}
-    <p class="status">Coucher du soleil ${esc(T.trip.sunset)} · ${esc(T.trip.weather)}</p>`;
-}
+  const pills = T.days.map((d) => `<a class="daypill" href="#programme/${d.date}" aria-current="${d === day}" aria-label="${esc(fmtDate(d.date))}">${esc(cap(fmt(d.date, { weekday: "short" }).replace(".", "")))}<b>${esc(fmt(d.date, { day: "numeric" }))}</b></a>`).join("");
 
-function viewProgram(dateArg) {
-  const day = T.days.find((d) => d.date === dateArg) || T.days.find((d) => d.date === ui.day) || T.days.find((d) => d.date === romeDate()) || T.days[0];
-  ui.day = day.date;
-  setHeader("Les 4 jours", "Programme");
-  const tabs = T.days.map((d) => `<a class="chip" href="#programme/${d.date}" aria-current="${d.date === day.date}">${esc(d.label)}</a>`).join("");
-  return `<div class="chips" role="tablist">${tabs}</div>${dayHtml(day, day.date === romeDate())}`;
+  day.steps.forEach((s) => (s.date = day.date));
+  let nowIdx = -1;
+  if (day === live) { const t = romeTime(); day.steps.forEach((s, k) => { if (s.time <= t) nowIdx = k; }); }
+  let list;
+  if (nowIdx >= 0) {
+    const before = day.steps.slice(0, nowIdx), after = day.steps.slice(nowIdx + 1);
+    list = `<ol class="timeline">${heroHtml(day.steps[nowIdx], true)}</ol>
+      ${after.length ? `<p class="sec">Ensuite</p><ol class="timeline">${after.map((s) => stepHtml(s)).join("")}</ol>` : ""}
+      ${before.length ? `<details class="earlier"><summary>Plus tôt (${before.length})</summary><ol class="timeline">${before.map(rowHtml).join("")}</ol></details>` : ""}`;
+  } else {
+    list = `<ol class="timeline">${day.steps.map((s) => stepHtml(s)).join("")}</ol>`;
+  }
+  return `<p class="sub">${esc(day.title)}</p>${banner}<nav class="days" aria-label="Jours">${pills}</nav>${list}
+    <p class="status">Coucher du soleil ${esc(T.trip.sunset)} · ${esc(T.trip.weather)}</p>`;
 }
 
 function viewPlaces() {
@@ -118,10 +149,10 @@ function placeCards() {
   const list = visiblePlaces().filter((p) => (ui.cat === "all" || p.category === ui.cat) &&
     (!q || [p.name, p.area, p.why, p.address].some((f) => norm(f).includes(q))));
   if (!list.length) return `<li class="empty">Aucun lieu ne correspond.</li>`;
-  return list.map((p) => `<li><button class="card" data-place="${esc(p.id)}">
-      <span class="txt"><span class="kind">${esc(T.categories[p.category] || p.category)}</span><b>${esc(p.name)}</b>
-      <span class="area">${esc(p.area || "")}${p.status && p.status !== "retenu" ? ` · <span class="status">${esc(p.status)}</span>` : ""}</span></span>
-      ${p.photo ? `<img src="${esc(p.photo.src)}" alt="" loading="lazy">` : ""}
+  return list.map((p) => `<li><button class="row card" data-place="${esc(p.id)}">
+      ${p.photo ? `<img class="thumb" src="${esc(p.photo.src)}" alt="" loading="lazy">` : `<span class="thumb">${catIcon(p)}</span>`}
+      <span class="row-tx"><span class="row-h">${esc(T.categories[p.category] || p.category)}</span><span class="row-n">${esc(p.name)}</span>
+      <span class="row-p">${esc(p.area || "")}${p.status && p.status !== "retenu" ? ` · <span class="status-txt">${esc(p.status)}</span>` : ""}</span></span>${ic("chev")}
     </button></li>`).join("");
 }
 
@@ -141,9 +172,9 @@ function viewResas() {
       <label class="field">N° de confirmation<input type="text" data-field="conf" value="${esc(s.conf)}" autocomplete="off" inputmode="text"></label>
       <label class="field">Note<textarea data-field="note">${esc(s.note)}</textarea></label>
       <span class="saved" aria-live="polite"></span>
-      <div class="row">
-        ${phone ? `<a class="btn call" href="${telHref(phone[0])}">${ICON.phone} Appeler</a>` : ""}
-        ${p ? `<button class="btn" data-place="${esc(p.id)}">${ICON.map} Fiche du lieu</button>` : ""}
+      <div class="row-btns">
+        ${phone ? `<a class="pill dark" href="${telHref(phone[0])}">${ic("phone")} Appeler</a>` : ""}
+        ${p ? `<button class="pill" data-place="${esc(p.id)}">${ic("info")} Fiche du lieu</button>` : ""}
       </div>
     </li>`;
   }).join("")}</ul>`;
@@ -160,7 +191,7 @@ function viewInfos() {
     <p>Dans Google Maps, téléchargez la carte de Florence (photo de profil → Cartes hors connexion → Sélectionner votre carte). L'itinéraire à pied marchera alors sans réseau.</p>
     <p class="muted">Adresses, horaires, téléphones et réservations restent lisibles ici en mode avion.</p></section>
   <section class="block"><h2>Taxis</h2>
-    <div class="actions">${tr.taxi_phones.map((t) => `<a class="btn call" href="${telHref(t.phone)}">${ICON.phone} ${esc(t.phone.replace("+39 ", ""))}</a>`).join("")}</div>
+    <div class="actions">${tr.taxi_phones.map((t) => `<a class="pill dark" href="${telHref(t.phone)}">${ic("phone")} ${esc(t.phone.replace("+39 ", ""))}</a>`).join("")}</div>
     <p class="muted">${tr.taxi_phones.map((t) => `${esc(t.name)} : appli ${esc(t.app)}`).join(" · ")}</p>
     ${tr.taxi_apps ? `<p>${esc(tr.taxi_apps)}</p>` : ""}
     <p>${esc(tr.taxi_prices)}</p><p>${esc(tr.taxi_ranks)}</p></section>
@@ -179,24 +210,29 @@ function openPlace(id) {
   const p = placeById[id];
   if (!p) return;
   const l = links(p), apple = store.get("apple", false);
-  const fact = (k, v) => (v ? `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>` : "");
+  const fact = (icon, v, small) => (v ? `<div class="fact">${ic(icon)}<div>${esc(v)}${small ? `<small>${small}</small>` : ""}</div></div>` : "");
+  const act = (href, icon, label, main) => `<a class="act${main ? " main" : ""}" href="${href}"${href.startsWith("tel:") ? "" : ' target="_blank" rel="noopener"'}><span>${ic(icon)}</span>${label}</a>`;
   const sheet = $("#sheet");
   sheet.innerHTML = `<div class="sheet">
-    ${p.photo ? `<figure class="sheet-photo"><img src="${esc(p.photo.src)}" alt="${esc(p.name)}"><figcaption>Photo : ${esc(p.photo.credit)}, <a href="${esc(p.photo.source)}" target="_blank" rel="noopener">${esc(p.photo.license)}</a></figcaption></figure>` : ""}
-    <div class="sheet-head"><div><p class="eyebrow">${esc(T.categories[p.category] || "")}${p.area ? " · " + esc(p.area) : ""}</p><h2 id="sheet-title">${esc(p.name)}</h2></div>
-      <button class="close" data-close aria-label="Fermer">×</button></div>
-    <div class="actions">
-      <a class="btn primary" href="${l.maps}" target="_blank" rel="noopener">${ICON.map} Maps</a>
-      <a class="btn primary" href="${l.walk}" target="_blank" rel="noopener">${ICON.walk} Y aller à pied</a>
-      <a class="btn" href="${l.google}" target="_blank" rel="noopener">${ICON.search} Avis Google</a>
-      ${p.phone ? `<a class="btn call" href="${telHref(p.phone)}">${ICON.phone} Appeler</a>` : ""}
-      ${p.website ? `<a class="btn" href="${esc(p.website)}" target="_blank" rel="noopener">${ICON.web} Site</a>` : ""}
-      ${p.address ? `<button class="btn" data-copy="${esc(p.address)}">${ICON.copy} Copier l'adresse</button>` : ""}
-      ${apple ? `<a class="btn" href="${l.apple}" target="_blank" rel="noopener">${ICON.apple} Apple Plans</a>` : ""}
+    ${p.photo ? `<div class="sheet-photo"><img src="${esc(p.photo.src)}" alt="${esc(p.name)}"></div>` : ""}
+    <button class="close" data-close aria-label="Fermer">${ic("close")}</button>
+    <div class="sheet-in">
+      <p class="kicker">${esc(T.categories[p.category] || "")}${p.area ? " · " + esc(p.area) : ""}</p>
+      <h2 id="sheet-title">${esc(p.name)}${resaTag(p)}</h2>
+      ${p.why ? `<p class="sub">${esc(p.why)}</p>` : ""}
+      <div class="acts">
+        ${act(l.walk, "walk", "À pied", true)}${act(l.maps, "map", "Carte")}${act(l.google, "star", "Avis")}
+        ${p.phone ? act(telHref(p.phone), "phone", "Appeler") : ""}${p.website ? act(esc(p.website), "web", "Site") : ""}
+        ${apple ? act(l.apple, "apple", "Plans") : ""}
+      </div>
+      ${p.tip ? `<p class="tip"><b>Astuce.</b> ${esc(p.tip)}</p>` : ""}
+      <div class="facts">
+        ${fact("clock", p.hours)}${fact("tag", p.price)}
+        ${p.address ? `<button class="fact" data-copy="${esc(p.address)}">${ic("pin")}<div>${esc(p.address)}<small>Toucher pour copier l'adresse</small></div></button>` : ""}
+        ${fact("phone", p.phone)}
+      </div>
+      ${p.photo ? `<p class="credit">Photo : ${esc(p.photo.credit)}, <a href="${esc(p.photo.source)}" target="_blank" rel="noopener">${esc(p.photo.license)}</a></p>` : ""}
     </div>
-    ${p.why ? `<p class="why">${esc(p.why)}</p>` : ""}
-    ${p.tip ? `<p class="tip"><b>Astuce · </b>${esc(p.tip)}</p>` : ""}
-    <dl class="facts">${fact("Adresse", p.address)}${fact("Horaires", p.hours)}${fact("Prix", p.price)}${fact("Téléphone", p.phone)}</dl>
   </div>`;
   if (!sheet.open) sheet.showModal();
   sheet.scrollTop = 0;
@@ -205,10 +241,11 @@ function openPlace(id) {
 // ---------- Routeur ----------
 function render() {
   const [route, arg] = location.hash.slice(1).split("/");
-  const views = { aujourdhui: viewToday, programme: () => viewProgram(arg), lieux: viewPlaces, resas: viewResas, infos: viewInfos };
+  const views = { aujourdhui: () => viewDay(), programme: () => viewDay(arg), lieux: viewPlaces, resas: viewResas, infos: viewInfos };
   const key = views[route] ? route : "aujourdhui";
   $("#view").innerHTML = views[key]();
-  document.querySelectorAll(".tabs a").forEach((a) => (a.dataset.tab === key ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+  const tab = key === "programme" ? "aujourdhui" : key;
+  document.querySelectorAll(".tabs a").forEach((a) => (a.dataset.tab === tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
 }
 
 function toast(msg) {
