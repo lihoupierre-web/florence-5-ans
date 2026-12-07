@@ -598,7 +598,12 @@
       "price": "≈ 35–45 €/pers.",
       "why": "La trattoria familiale que les Florentins citent en premier : ribollita, arista, bollito.",
       "tip": "Réserver par téléphone.",
-      "maps_query": "Trattoria Da Ruggero, Via Senese 89r, Firenze"
+      "maps_query": "Trattoria Da Ruggero, Via Senese 89r, Firenze",
+      "dishes": [
+        "ribollita",
+        "arista",
+        "bollito"
+      ]
     },
     {
       "id": "il-magazzino",
@@ -615,7 +620,11 @@
       "price": null,
       "why": "Trattoria traditionnelle, tripes et lampredotto.",
       "tip": null,
-      "maps_query": "Il Magazzino, Piazza della Passera, Firenze"
+      "maps_query": "Il Magazzino, Piazza della Passera, Firenze",
+      "dishes": [
+        "trippa",
+        "lampredotto"
+      ]
     },
     {
       "id": "le-volpi-e-luva",
@@ -649,7 +658,10 @@
       "price": null,
       "why": "Pizza au levain.",
       "tip": "Dîner simple du samedi.",
-      "maps_query": "Berberè, Piazza de' Nerli, Firenze"
+      "maps_query": "Berberè, Piazza de' Nerli, Firenze",
+      "dishes": [
+        "pizza"
+      ]
     },
     {
       "id": "brindellone",
@@ -751,7 +763,10 @@
       "price": null,
       "why": "Torréfacteur, excellent café.",
       "tip": null,
-      "maps_query": "Ditta Artigianale, Via dello Sprone 5r, Firenze"
+      "maps_query": "Ditta Artigianale, Via dello Sprone 5r, Firenze",
+      "dishes": [
+        "espresso"
+      ]
     },
     {
       "id": "s-forno",
@@ -802,7 +817,17 @@
       "price": null,
       "why": "Le lampredotto, institution du marché.",
       "tip": null,
-      "maps_query": "Nerbone, Mercato Centrale, Firenze"
+      "maps_query": "Nerbone, Mercato Centrale, Firenze",
+      "dishes": [
+        "lampredotto",
+        "bollito"
+      ],
+      "photo": {
+        "src": "photos/nerbone.jpg",
+        "credit": "Winniepix",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:At_Nerbone%2C_the_central_market_in_Florence_-_serving_bollito_di_manzi_and_tripe_sandwiches_%2816821894141%29.jpg"
+      }
     },
     {
       "id": "gelateria-passera",
@@ -819,7 +844,10 @@
       "price": null,
       "why": "Gelato artisanal, bacs couverts.",
       "tip": null,
-      "maps_query": "Gelateria della Passera, Firenze"
+      "maps_query": "Gelateria della Passera, Firenze",
+      "dishes": [
+        "gelato"
+      ]
     },
     {
       "id": "sorbettiera",
@@ -836,7 +864,10 @@
       "price": null,
       "why": "Gelateria de quartier, près de l'Horto.",
       "tip": null,
-      "maps_query": "La Sorbettiera, Piazza Tasso 11, Firenze"
+      "maps_query": "La Sorbettiera, Piazza Tasso 11, Firenze",
+      "dishes": [
+        "gelato"
+      ]
     },
     {
       "id": "pitti-gola",
@@ -972,7 +1003,10 @@
       "address": "Viale Don Giovanni Minzoni 10R, 50129 Firenze",
       "why": "La bistecca alla fiorentina, servie sur planche, dans une salle fréquentée par les Florentins. Conseil de Francesca, une amie qui a vécu près de Florence.",
       "tip": "Réserver à l'avance, c'est indispensable. ≈ 35 min à pied de l'Horto : prendre un taxi. Demander « quanto al chilo ? ».",
-      "maps_query": "Ristorante Perseus, Viale Don Minzoni 10, Firenze"
+      "maps_query": "Ristorante Perseus, Viale Don Minzoni 10, Firenze",
+      "dishes": [
+        "bistecca"
+      ]
     },
     {
       "lat": null,
@@ -1006,7 +1040,13 @@
       "address": "Piazza Santo Spirito 9, 50125 Firenze",
       "why": "L'apéritif sur la loggia Renaissance, vue sur les toits et Santo Spirito. Francesca y est allée avec Pierre. Conseil de Francesca, une amie qui a vécu près de Florence.",
       "tip": "Réservation obligatoire sur leur site. Par l'entrée principale, suivre l'hôtel et prendre l'ascenseur jusqu'au dernier étage.",
-      "maps_query": "Loggia Roof Bar, Palazzo Guadagni, Piazza Santo Spirito 9, Firenze"
+      "maps_query": "Loggia Roof Bar, Palazzo Guadagni, Piazza Santo Spirito 9, Firenze",
+      "photo": {
+        "src": "photos/loggia-roof-bar.jpg",
+        "credit": "sailko",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Palazzo_guadagni%2C_firenze.JPG"
+      }
     },
     {
       "lat": null,
@@ -1460,5 +1500,139 @@
     "Hôtel : Horto Convento réservé, petit-déjeuner inclus.",
     "Locale Firenze : reste retiré.",
     "Photos : photos libres de droits (Wikimedia Commons), une par lieu, mises en cache pour le hors ligne."
+  ],
+  "dishes": [
+    {
+      "id": "ribollita",
+      "name": "Ribollita",
+      "fr": "Soupe épaisse de pain rassis, haricots blancs et chou noir, réchauffée le lendemain.",
+      "photo": {
+        "src": "photos/plats/ribollita.jpg",
+        "credit": "Ta4e Negodue",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ribollita_Siena.jpg"
+      }
+    },
+    {
+      "id": "pappa",
+      "name": "Pappa al pomodoro",
+      "fr": "Soupe épaisse de pain et de tomate, à l'huile d'olive.",
+      "photo": {
+        "src": "photos/plats/pappa.jpg",
+        "credit": "Ɱ",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:PappaPomodoro.png"
+      }
+    },
+    {
+      "id": "crostini",
+      "name": "Crostini toscani",
+      "fr": "Pain grillé au pâté de foies de volaille, l'antipasto classique.",
+      "photo": {
+        "src": "photos/plats/crostini.jpg",
+        "credit": "007007wiki at English Wikipedia",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Crostini_Toscani.png"
+      }
+    },
+    {
+      "id": "bistecca",
+      "name": "Bistecca alla fiorentina",
+      "fr": "Côte de bœuf épaisse, grillée et servie saignante, vendue au poids.",
+      "photo": {
+        "src": "photos/plats/bistecca.jpg",
+        "credit": "mike packard",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bistecca_alla_fiorentina-01.jpg"
+      }
+    },
+    {
+      "id": "lampredotto",
+      "name": "Lampredotto",
+      "fr": "Caillette de bœuf mijotée, en panino avec salsa verde : le casse-croûte florentin.",
+      "photo": {
+        "src": "photos/plats/lampredotto.jpg",
+        "credit": "Lucarelli",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lampredotto_sandwich.JPG"
+      }
+    },
+    {
+      "id": "trippa",
+      "name": "Trippa alla fiorentina",
+      "fr": "Tripes mijotées à la tomate, avec du parmesan.",
+      "photo": {
+        "src": "photos/plats/trippa.jpg",
+        "credit": "Anna.Massini",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trippa_alla_fiorentina_-.jpg"
+      }
+    },
+    {
+      "id": "arista",
+      "name": "Arista",
+      "fr": "Échine de porc rôtie à l'ail et au romarin.",
+      "photo": {
+        "src": "photos/plats/arista.jpg",
+        "credit": "Arnold Gatilao",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Arista_in_agrodolce.jpg"
+      }
+    },
+    {
+      "id": "bollito",
+      "name": "Bollito",
+      "fr": "Viandes bouillies, servies avec une salsa verde.",
+      "photo": {
+        "src": "photos/plats/bollito.jpg",
+        "credit": "Albarubescens",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gran_bollito_misto_piemontese.jpg"
+      }
+    },
+    {
+      "id": "cantucci",
+      "name": "Cantucci",
+      "fr": "Biscuits aux amandes, à tremper dans le vin santo.",
+      "photo": {
+        "src": "photos/plats/cantucci.jpg",
+        "credit": "Matteo Bertini",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:I_cantuccini.jpg"
+      }
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza au levain",
+      "fr": "Pâte au levain, longue fermentation.",
+      "photo": {
+        "src": "photos/plats/pizza.jpg",
+        "credit": "Bex Walton from London, England",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_%2848701940197%29.jpg"
+      }
+    },
+    {
+      "id": "gelato",
+      "name": "Gelato",
+      "fr": "Glace artisanale : les bacs couverts sont bon signe.",
+      "photo": {
+        "src": "photos/plats/gelato.jpg",
+        "credit": "EquipmentAndConcepts",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Delicious_Gelato_on_display.jpg"
+      }
+    },
+    {
+      "id": "espresso",
+      "name": "Caffè",
+      "fr": "Un espresso, debout au comptoir.",
+      "photo": {
+        "src": "photos/plats/espresso.jpg",
+        "credit": "Lemone",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg"
+      }
+    }
   ]
 }

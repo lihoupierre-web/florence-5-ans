@@ -11,6 +11,10 @@ const store = {
 
 let T; // le contenu de trip.json
 let placeById = {};
+let dishById = {};
+const dishesOf = (p) => (p?.dishes || []).map((id) => dishById[id]).filter(Boolean);
+// Photo du lieu, sinon celle d'un de ses plats.
+const coverOf = (p) => p?.photo || dishesOf(p).find((d) => d.photo)?.photo;
 const ui = { cat: "all", q: "" };
 
 const PATHS = {
@@ -82,7 +86,7 @@ function heroHtml(s, now) {
   const p = placeById[s.place_id];
   const place = p && !s.title.includes(p.name) ? `<p class="place">${esc(p.name)}</p>` : "";
   return `<li class="hero${now ? " now" : ""}">
-    ${p?.photo ? `<img src="${esc(p.photo.src)}" alt="">` : ""}
+    ${coverOf(p) ? `<img src="${esc(coverOf(p).src)}" alt="">` : ""}
     <div class="hero-in">
       <p class="hero-k">${esc(s.time)} · ${now ? "En ce moment" : "Moment fort"}</p>
       <h3>${esc(s.title)}${resaTag(p, s.date)}</h3>${place}
@@ -94,7 +98,7 @@ function heroHtml(s, now) {
 
 function rowHtml(s) {
   const p = placeById[s.place_id];
-  const thumb = p?.photo ? `<img class="thumb" src="${esc(p.photo.src)}" alt="" loading="lazy">` : `<span class="thumb">${catIcon(p)}</span>`;
+  const thumb = coverOf(p) ? `<img class="thumb" src="${esc(coverOf(p).src)}" alt="" loading="lazy">` : `<span class="thumb">${catIcon(p)}</span>`;
   const sub = [p && !s.title.includes(p.name) ? p.name : "", s.note].filter(Boolean).map(esc).join(" · ");
   const inner = `${thumb}<span class="row-tx"><span class="row-h">${esc(s.time)}</span><span class="row-n">${esc(s.title)}${resaTag(p, s.date)}</span>${sub ? `<span class="row-p">${sub}</span>` : ""}</span>`;
   return `<li>${p ? `<button class="row" data-place="${esc(p.id)}">${inner}${ic("chev")}</button>` : `<div class="row">${inner}</div>`}${altsHtml(s)}</li>`;
@@ -150,7 +154,7 @@ function placeCards() {
     (!q || [p.name, p.area, p.why, p.address].some((f) => norm(f).includes(q))));
   if (!list.length) return `<li class="empty">Aucun lieu ne correspond.</li>`;
   return list.map((p) => `<li><button class="row card" data-place="${esc(p.id)}">
-      ${p.photo ? `<img class="thumb" src="${esc(p.photo.src)}" alt="" loading="lazy">` : `<span class="thumb">${catIcon(p)}</span>`}
+      ${coverOf(p) ? `<img class="thumb" src="${esc(coverOf(p).src)}" alt="" loading="lazy">` : `<span class="thumb">${catIcon(p)}</span>`}
       <span class="row-tx"><span class="row-h">${esc(T.categories[p.category] || p.category)}</span><span class="row-n">${esc(p.name)}</span>
       <span class="row-p">${esc(p.area || "")}${p.status && p.status !== "retenu" ? ` · <span class="status-txt">${esc(p.status)}</span>` : ""}</span></span>${ic("chev")}
     </button></li>`).join("");
@@ -185,11 +189,15 @@ function viewInfos() {
   const tr = T.transport;
   const theme = store.get("theme", "auto"), apple = store.get("apple", false);
   const seg = (name, val, opts) => `<span class="seg">${opts.map(([v, l]) => `<button data-set="${name}" data-val="${v}" aria-pressed="${String(val) === v}">${l}</button>`).join("")}</span>`;
-  const credits = T.places.filter((p) => p.photo).map((p) => `<li>${esc(p.name)} : ${esc(p.photo.credit)}, <a href="${esc(p.photo.source)}" target="_blank" rel="noopener">${esc(p.photo.license)}</a></li>`).join("");
+  const credits = [...T.places, ...(T.dishes || [])].filter((p) => p.photo).map((p) => `<li>${esc(p.name)} : ${esc(p.photo.credit)}, <a href="${esc(p.photo.source)}" target="_blank" rel="noopener">${esc(p.photo.license)}</a></li>`).join("");
+  const eatHere = (d) => T.places.filter((p) => p.status !== "retiré" && (p.dishes || []).includes(d.id));
+  const dishes = (T.dishes || []).map((d) => `<li class="dish">${d.photo ? `<img src="${esc(d.photo.src)}" alt="" loading="lazy">` : ""}<b>${esc(d.name)}</b><span>${esc(d.fr)}</span>
+    ${eatHere(d).map((p) => `<button class="where" data-place="${esc(p.id)}">${esc(p.name)} ›</button>`).join("")}</li>`).join("");
   return `
   <section class="block"><h2>Avant de partir</h2>
     <p>Dans Google Maps, téléchargez la carte de Florence (photo de profil → Cartes hors connexion → Sélectionner votre carte). L'itinéraire à pied marchera alors sans réseau.</p>
     <p class="muted">Adresses, horaires, téléphones et réservations restent lisibles ici en mode avion.</p></section>
+  <section class="block"><h2>À goûter à Florence</h2><ul class="dishes">${dishes}</ul></section>
   <section class="block"><h2>Taxis</h2>
     <div class="actions">${tr.taxi_phones.map((t) => `<a class="pill dark" href="${telHref(t.phone)}">${ic("phone")} ${esc(t.phone.replace("+39 ", ""))}</a>`).join("")}</div>
     <p class="muted">${tr.taxi_phones.map((t) => `${esc(t.name)} : appli ${esc(t.app)}`).join(" · ")}</p>
@@ -211,10 +219,13 @@ function openPlace(id) {
   if (!p) return;
   const l = links(p), apple = store.get("apple", false);
   const fact = (icon, v, small) => (v ? `<div class="fact">${ic(icon)}<div>${esc(v)}${small ? `<small>${small}</small>` : ""}</div></div>` : "");
+  const ds = dishesOf(p), dishShots = ds.filter((d) => d.photo);
+  const slides = [...(p.photo ? [{ photo: p.photo, alt: p.name, label: dishShots.length ? p.name : "" }] : []),
+    ...dishShots.map((d) => ({ photo: d.photo, alt: d.name, label: d.name }))];
   const act = (href, icon, label, main) => `<a class="act${main ? " main" : ""}" href="${href}"${href.startsWith("tel:") ? "" : ' target="_blank" rel="noopener"'}><span>${ic(icon)}</span>${label}</a>`;
   const sheet = $("#sheet");
   sheet.innerHTML = `<div class="sheet">
-    ${p.photo ? `<div class="sheet-photo"><img src="${esc(p.photo.src)}" alt="${esc(p.name)}"></div>` : ""}
+    ${slides.length ? `<div class="sheet-photo">${slides.map((s, k) => `<figure><img src="${esc(s.photo.src)}" alt="${esc(s.alt)}"${k ? ' loading="lazy"' : ""}>${s.label ? `<figcaption>${esc(s.label)}${slides.length > 1 ? ` · ${k + 1}/${slides.length}` : ""}</figcaption>` : ""}</figure>`).join("")}</div>` : ""}
     <button class="close" data-close aria-label="Fermer">${ic("close")}</button>
     <div class="sheet-in">
       <p class="kicker">${esc(T.categories[p.category] || "")}${p.area ? " · " + esc(p.area) : ""}</p>
@@ -225,13 +236,14 @@ function openPlace(id) {
         ${p.phone ? act(telHref(p.phone), "phone", "Appeler") : ""}${p.website ? act(esc(p.website), "web", "Site") : ""}
         ${apple ? act(l.apple, "apple", "Plans") : ""}
       </div>
+      ${ds.length ? `<p class="taste"><b>À goûter ici</b> ${ds.map((d) => esc(d.name)).join(" · ")}</p>` : ""}
       ${p.tip ? `<p class="tip"><b>Astuce.</b> ${esc(p.tip)}</p>` : ""}
       <div class="facts">
         ${fact("clock", p.hours)}${fact("tag", p.price)}
         ${p.address ? `<button class="fact" data-copy="${esc(p.address)}">${ic("pin")}<div>${esc(p.address)}<small>Toucher pour copier l'adresse</small></div></button>` : ""}
         ${fact("phone", p.phone)}
       </div>
-      ${p.photo ? `<p class="credit">Photo : ${esc(p.photo.credit)}, <a href="${esc(p.photo.source)}" target="_blank" rel="noopener">${esc(p.photo.license)}</a></p>` : ""}
+      ${slides.length ? `<p class="credit">Photos Wikimedia Commons${dishShots.length ? " (plats : photos d'illustration, pas forcément prises ici)" : ""} : ${slides.map((s) => `${esc(s.photo.credit)}, <a href="${esc(s.photo.source)}" target="_blank" rel="noopener">${esc(s.photo.license)}</a>`).join(" · ")}</p>` : ""}
     </div>
   </div>`;
   if (!sheet.open) sheet.showModal();
@@ -306,6 +318,7 @@ window.addEventListener("offline", showOnline);
     return;
   }
   placeById = Object.fromEntries(T.places.map((p) => [p.id, p]));
+  dishById = Object.fromEntries((T.dishes || []).map((d) => [d.id, d]));
   render();
   setInterval(() => { if (/^#?(aujourdhui)?$/.test(location.hash) && !$("#sheet").open) render(); }, 60000); // « En ce moment » à jour
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
