@@ -4,20 +4,20 @@
   --verde: #2E5E4E; --verde-soft: #EAF2EE; --rosa: #A4554B; --rosa-soft: #F8ECE9; --on-verde: #FFFFFF;
   --shadow: 0 1px 2px rgb(0 0 0 / .06), 0 8px 24px rgb(0 0 0 / .08);
   --font: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --tabs-h: 64px; --pad: 24px;
+  --tabs-h: 64px; --pad: 24px; --tiles: none;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0F1211; --soft: #1C211F; --surface: #171B19; --ink: #EDEFEE; --muted: #9AA29E; --faint: #5C6460; --line: #252B28;
     --verde: #8CC1AC; --verde-soft: #1A2823; --rosa: #E6A79D; --rosa-soft: #2D2220; --on-verde: #0F1211;
-    --shadow: 0 0 0 1px #252B28; color-scheme: dark;
+    --shadow: 0 0 0 1px #252B28; color-scheme: dark; --tiles: invert(1) hue-rotate(180deg) brightness(.85) contrast(.9);
   }
 }
 :root[data-theme="dark"] {
   --bg: #0F1211; --soft: #1C211F; --surface: #171B19; --ink: #EDEFEE; --muted: #9AA29E; --faint: #5C6460; --line: #252B28;
   --verde: #8CC1AC; --verde-soft: #1A2823; --rosa: #E6A79D; --rosa-soft: #2D2220; --on-verde: #0F1211;
-  --shadow: 0 0 0 1px #252B28; color-scheme: dark;
+  --shadow: 0 0 0 1px #252B28; color-scheme: dark; --tiles: invert(1) hue-rotate(180deg) brightness(.85) contrast(.9);
 }
 
 * { box-sizing: border-box; }
@@ -48,7 +48,7 @@ main { max-width: 680px; margin: 0 auto; padding: 12px var(--pad) 24px; outline:
 .sec { font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; margin: 8px 0 -8px; }
 
 /* Barre d'onglets */
-.tabs { position: fixed; inset: auto 0 0 0; z-index: 30; display: grid; grid-template-columns: repeat(4, 1fr);
+.tabs { position: fixed; inset: auto 0 0 0; z-index: 30; display: grid; grid-template-columns: repeat(5, 1fr);
   background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
   border-top: 1px solid var(--line); padding: 4px 8px env(safe-area-inset-bottom); }
 .tabs a { min-height: var(--tabs-h); display: grid; place-items: center; align-content: center; gap: 4px;
@@ -200,3 +200,18 @@ dialog::backdrop { background: rgb(0 0 0 / .4); }
 .dish b { font-size: 15px; }
 .dish span { font-size: 13px; color: var(--muted); line-height: 1.4; }
 .where { min-height: 44px; font-size: 13px; font-weight: 600; color: var(--verde); }
+
+/* Carte (Leaflet + tuiles OpenStreetMap, en réseau seulement) */
+.days.five { grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.map { height: min(56vh, 460px); border-radius: 20px; overflow: hidden; background: var(--soft); isolation: isolate; }
+.map.leaflet-container { font: 12px/1.4 var(--font); background: var(--soft); }
+.map .leaflet-tile-pane { filter: var(--tiles); }
+.map .leaflet-control-attribution { background: color-mix(in srgb, var(--bg) 85%, transparent); color: var(--muted); }
+.map .leaflet-control-attribution a { color: inherit; }
+.pin { display: grid; place-items: center; }
+.pin span { width: 14px; height: 14px; border-radius: 50%; background: var(--verde); border: 2px solid var(--bg); box-shadow: 0 1px 3px rgb(0 0 0 / .3); }
+.pin.home span { width: 20px; height: 20px; background: var(--ink); }
+.pin.num span { width: 28px; height: 28px; display: grid; place-items: center; color: var(--on-verde); font: 700 13px/1 var(--font); }
+.map-off { background: var(--soft); border-radius: 20px; padding: 20px; color: var(--muted); font-size: 15px; }
+.go { justify-content: center; }
+.thumb.num { font-weight: 700; font-size: 17px; color: var(--verde); }

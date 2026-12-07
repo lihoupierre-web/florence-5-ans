@@ -1,8 +1,9 @@
 // Hors connexion : l'app, trip.json et les photos sont mis en cache à l'installation.
 // Changer VERSION à chaque mise en ligne pour que les téléphones récupèrent la nouvelle version.
-const VERSION = "v4";
+const VERSION = "v5";
 const CACHE = "florence-" + VERSION;
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "data/trip.json",
+  "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
   "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {

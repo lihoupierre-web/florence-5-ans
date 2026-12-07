@@ -53,8 +53,9 @@ const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 // ---------- Liens ----------
 const telHref = (p) => "tel:" + p.replace(/[^\d+]/g, "");
+const mapsQ = (p) => enc(p.maps_query || `${p.name}, ${p.address || "Firenze"}`);
 function links(p) {
-  const q = enc(p.maps_query || `${p.name}, ${p.address || "Firenze"}`);
+  const q = mapsQ(p);
   return {
     maps: `https://www.google.com/maps/search/?api=1&query=${q}`,
     walk: `https://www.google.com/maps/dir/?api=1&destination=${q}&travelmode=walking`,
@@ -146,7 +147,8 @@ function viewPlaces() {
     <div class="chips">${chips}</div>
     <ul class="cards" id="cards">${placeCards()}</ul>`;
 }
-const visiblePlaces = () => T.places.filter((p) => p.status !== "retiré");
+// Logement : seul l'hôtel réservé ; les autres hôtels restent dans trip.json (phase de choix).
+const visiblePlaces = () => T.places.filter((p) => p.status !== "retiré" && (p.category !== "hotel" || p.status === "réservé"));
 function placeCards() {
   const q = ui.q.trim().toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
   const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
@@ -158,6 +160,64 @@ function placeCards() {
       <span class="row-tx"><span class="row-h">${esc(T.categories[p.category] || p.category)}</span><span class="row-n">${esc(p.name)}</span>
       <span class="row-p">${esc(p.area || "")}${p.status && p.status !== "retenu" ? ` · <span class="status-txt">${esc(p.status)}</span>` : ""}</span></span>${ic("chev")}
     </button></li>`).join("");
+}
+
+// ---------- Carte ----------
+// Étapes du jour qui ont un lieu, dans l'ordre, sans répéter deux fois de suite le même lieu.
+function dayStops(day) {
+  const stops = [];
+  for (const s of day.steps) { const p = placeById[s.place_id]; if (p && p !== stops.at(-1)?.p) stops.push({ s, p }); }
+  return stops;
+}
+const walkRoute = (ps) => `https://www.google.com/maps/dir/?api=1&origin=${mapsQ(ps[0])}&destination=${mapsQ(ps.at(-1))}` +
+  (ps.length > 2 ? `&waypoints=${ps.slice(1, -1).map(mapsQ).join("%7C")}` : "") + "&travelmode=walking";
+const hasXY = (p) => p.lat != null && p.lng != null;
+
+function viewMap(date) {
+  const day = T.days.find((d) => d.date === date);
+  const pills = [["", "Tout", "Tous les lieux"], ...T.days.map((d) => [d.date, fmt(d.date, { weekday: "short" }).replace(".", ""), fmtDate(d.date)])]
+    .map(([d, l, aria]) => `<a class="daypill" href="#carte${d ? "/" + d : ""}" aria-current="${(day?.date || "") === d}" aria-label="${esc(aria)}">${d ? `${esc(cap(l))}<b>${esc(fmt(d, { day: "numeric" }))}</b>` : `<b>${l}</b>`}</a>`).join("");
+  const off = `<p class="map-off" id="map-off" hidden>La carte demande du réseau (fond OpenStreetMap).${day ? " Les étapes restent ci-dessous." : ` Toutes les adresses restent dans l'onglet <a href="#lieux">Lieux</a>.`}</p>`;
+  if (!day) {
+    setHeader(`${visiblePlaces().filter(hasXY).length} adresses`, "Carte");
+    return `<nav class="days five" aria-label="Jours">${pills}</nav><div class="map" id="map" role="region" aria-label="Carte des lieux"></div>${off}`;
+  }
+  const stops = dayStops(day);
+  setHeader(`${cap(fmtDate(day.date))} · ${stops.length} étapes`, "Carte");
+  const list = stops.map(({ s, p }, k) => `<li><button class="row" data-place="${esc(p.id)}"><span class="thumb num">${k + 1}</span>
+    <span class="row-tx"><span class="row-h">${esc(s.time)}</span><span class="row-n">${esc(p.name)}</span>${hasXY(p) ? "" : `<span class="row-p">Pas sur la carte</span>`}</span>${ic("chev")}</button></li>`).join("");
+  return `<nav class="days five" aria-label="Jours">${pills}</nav><div class="map" id="map" role="region" aria-label="Trajet du jour"></div>${off}
+    ${stops.length > 1 ? `<a class="pill dark go" href="${walkRoute(stops.map((x) => x.p))}" target="_blank" rel="noopener">${ic("walk")} Itinéraire à pied dans Google Maps</a>` : ""}
+    <ol class="timeline">${list}</ol>`;
+}
+
+let map;
+function mountMap(date) {
+  const box = $("#map");
+  if (!box) return;
+  const offline = () => { box.hidden = true; $("#map-off").hidden = false; };
+  // Les tuiles OSM ne sont pas mises en cache (politique d'usage d'OSM) : hors ligne, on affiche un message.
+  if (!navigator.onLine || !window.L) return offline();
+  map = L.map(box, { zoomControl: false });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>' })
+    .on("tileerror", () => { if (!navigator.onLine) offline(); }).addTo(map);
+  const pin = (p, n, cls) => L.marker([p.lat, p.lng], { title: p.name, alt: p.name, keyboard: true,
+    icon: L.divIcon({ className: "pin " + cls, html: `<span>${n ?? ""}</span>`, iconSize: [44, 44] }) })
+    .on("click", () => openPlace(p.id)).addTo(map);
+  const day = T.days.find((d) => d.date === date);
+  if (day) {
+    const stops = dayStops(day).map((x, k) => ({ ...x, n: k + 1 })).filter((x) => hasXY(x.p));
+    const pts = stops.map((x) => [x.p.lat, x.p.lng]);
+    L.polyline(pts, { color: getComputedStyle(box).getPropertyValue("--verde").trim(), weight: 3, opacity: .8 }).addTo(map);
+    stops.forEach((x) => pin(x.p, x.n, "num"));
+    map.fitBounds(pts, { padding: [32, 32], maxZoom: 16 });
+  } else {
+    const ps = visiblePlaces().filter(hasXY), home = placeById[T.trip.hotel_choice.place_id];
+    ps.forEach((p) => pin(p, p === home ? "" : null, p === home ? "home" : "dot"));
+    // Cadrage sur le centre : l'aéroport et ce qui est très loin de l'hôtel n'élargissent pas la vue.
+    map.fitBounds(ps.filter((p) => map.distance([p.lat, p.lng], [home.lat, home.lng]) < 4000).map((p) => [p.lat, p.lng]), { padding: [20, 20] });
+  }
 }
 
 function resaState(r) { return store.get("resa:" + r.id, { done: r.status === "fait", conf: r.confirmation || "", note: "" }); }
@@ -253,9 +313,11 @@ function openPlace(id) {
 // ---------- Routeur ----------
 function render() {
   const [route, arg] = location.hash.slice(1).split("/");
-  const views = { aujourdhui: () => viewDay(), programme: () => viewDay(arg), lieux: viewPlaces, resas: viewResas, infos: viewInfos };
+  const views = { aujourdhui: () => viewDay(), programme: () => viewDay(arg), lieux: viewPlaces, carte: () => viewMap(arg), resas: viewResas, infos: viewInfos };
   const key = views[route] ? route : "aujourdhui";
+  if (map) { map.remove(); map = null; }
   $("#view").innerHTML = views[key]();
+  if (key === "carte") mountMap(arg);
   const tab = key === "programme" ? "aujourdhui" : key;
   document.querySelectorAll(".tabs a").forEach((a) => (a.dataset.tab === tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
 }
@@ -281,7 +343,13 @@ document.addEventListener("click", async (e) => {
   else if (el.dataset.copy) {
     try { await navigator.clipboard.writeText(el.dataset.copy); toast("Adresse copiée"); }
     catch { toast(el.dataset.copy); }
-  } else if (el.dataset.cat) { ui.cat = el.dataset.cat; render(); }
+  } else if (el.dataset.cat) {
+    // Pas de render() : la rangée de pastilles garde sa position de défilement.
+    ui.cat = el.dataset.cat;
+    document.querySelectorAll("[data-cat]").forEach((c) => c.setAttribute("aria-pressed", c === el));
+    $("#cards").innerHTML = placeCards();
+    el.scrollIntoView({ inline: "nearest", block: "nearest" });
+  }
   else if (el.dataset.set) {
     const v = el.dataset.val;
     store.set(el.dataset.set, v === "true" ? true : v === "false" ? false : v);

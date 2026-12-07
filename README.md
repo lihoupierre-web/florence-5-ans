@@ -17,6 +17,7 @@ Le dossier de passation pour continuer le projet dans Claude Code.
 - En ligne : https://lihoupierre-web.github.io/florence-5-ans/ (GitHub Pages, branche `main`)
 - Essayer en local : `python3 -m http.server 8000` dans ce dossier, puis http://localhost:8000
 - Après chaque modification mise en ligne, changer `VERSION` dans `sw.js` pour que le téléphone récupère la nouvelle version.
+- Carte : Leaflet 1.9.4 copié dans `vendor/leaflet/` (licence BSD-2), fond OpenStreetMap (réseau seulement : les tuiles ne sont pas mises en cache, comme le demande la politique d'usage d'OSM). Coordonnées des lieux : Nominatim, voir `meta.coords_source` dans `trip.json`.
 - Photos : Wikimedia Commons, crédits et licences dans `trip.json` (champ `photo`) et dans l'écran Infos.
 
 ## Pour démarrer
