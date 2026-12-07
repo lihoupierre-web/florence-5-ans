@@ -1,6 +1,6 @@
 // Hors connexion : l'app, trip.json et les photos sont mis en cache à l'installation.
 // Changer VERSION à chaque mise en ligne pour que les téléphones récupèrent la nouvelle version.
-const VERSION = "v6";
+const VERSION = "v7";
 const CACHE = "florence-" + VERSION;
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "data/trip.json",
   "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
@@ -9,7 +9,8 @@ const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest
 self.addEventListener("install", (e) => {
   e.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    await cache.addAll(SHELL);
+    // cache: "reload" : sans ça, addAll peut reprendre l'ancien fichier dans le cache HTTP (GitHub Pages le garde 10 min).
+    await cache.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })));
     const trip = await (await cache.match("data/trip.json")).json();
     await cache.addAll([...trip.places, ...(trip.dishes || [])].filter((p) => p.photo).map((p) => p.photo.src));
     await self.skipWaiting();
