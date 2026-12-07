@@ -1,6 +1,6 @@
 // Hors connexion : l'app, trip.json et les photos sont mis en cache à l'installation.
 // Changer VERSION à chaque mise en ligne pour que les téléphones récupèrent la nouvelle version.
-const VERSION = "v7";
+const VERSION = "v8";
 const CACHE = "florence-" + VERSION;
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "data/trip.json",
   "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",

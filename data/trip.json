@@ -3,7 +3,7 @@
     "version": 2,
     "updated": "2026-11-30",
     "language": "fr",
-    "coords_source": "lat/lng : OpenStreetMap (Nominatim), relevés le 7 déc. 2026 et contrôlés un par un (adresse ou nom du lieu, quartier). null = non trouvé ou douteux.",
+    "coords_source": "lat/lng : OpenStreetMap (Nominatim), relevés le 7 déc. 2026 et contrôlés un par un (adresse ou nom du lieu, quartier). Corridor de Vasari : tronçon du Ponte Vecchio (relation OSM 21744598). null = non trouvé ou douteux (Giannini : absent d'OSM, adresse sans numéro).",
     "note": "Données issues de la préparation du voyage avec Claude (conversation du 1er novembre 2026). Horaires et prix relevés à cette date : à revérifier la semaine du départ. Les champs null sont inconnus : ne pas les inventer. v2 (30 nov. 2026) : ajout des conseils de Francesca."
   },
   "trip": {
@@ -213,8 +213,8 @@
       "status": "retenu",
       "area": "Offices → Ponte Vecchio → Boboli",
       "address": "Accès par la Galerie des Offices",
-      "lat": null,
-      "lng": null,
+      "lat": 43.767993,
+      "lng": 11.253244,
       "phone": "+39 055 0354135",
       "website": "https://www.uffizi.it",
       "hours": "Mar–dim, créneaux réservés",
