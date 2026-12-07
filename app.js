@@ -164,8 +164,10 @@ function placeCards() {
 
 // ---------- Carte ----------
 // Étapes du jour qui ont un lieu, dans l'ordre, sans répéter deux fois de suite le même lieu.
+// Les jours où l'hôtel n'est pas au programme, on part de l'hôtel (étape 1).
 function dayStops(day) {
-  const stops = [];
+  const home = placeById[T.trip.hotel_choice.place_id];
+  const stops = home && !day.steps.some((s) => s.place_id === home.id) ? [{ s: null, p: home }] : [];
   for (const s of day.steps) { const p = placeById[s.place_id]; if (p && p !== stops.at(-1)?.p) stops.push({ s, p }); }
   return stops;
 }
@@ -185,7 +187,7 @@ function viewMap(date) {
   const stops = dayStops(day);
   setHeader(`${cap(fmtDate(day.date))} · ${stops.length} étapes`, "Carte");
   const list = stops.map(({ s, p }, k) => `<li><button class="row" data-place="${esc(p.id)}"><span class="thumb num">${k + 1}</span>
-    <span class="row-tx"><span class="row-h">${esc(s.time)}</span><span class="row-n">${esc(p.name)}</span>${hasXY(p) ? "" : `<span class="row-p">Pas sur la carte</span>`}</span>${ic("chev")}</button></li>`).join("");
+    <span class="row-tx"><span class="row-h">${s ? esc(s.time) : "Départ"}</span><span class="row-n">${esc(p.name)}</span>${hasXY(p) ? "" : `<span class="row-p">Pas sur la carte</span>`}</span>${ic("chev")}</button></li>`).join("");
   return `<nav class="days five" aria-label="Jours">${pills}</nav><div class="map" id="map" role="region" aria-label="Trajet du jour"></div>${off}
     ${stops.length > 1 ? `<a class="pill dark go" href="${walkRoute(stops.map((x) => x.p))}" target="_blank" rel="noopener">${ic("walk")} Itinéraire à pied dans Google Maps</a>` : ""}
     <ol class="timeline">${list}</ol>`;
@@ -202,8 +204,11 @@ function mountMap(date) {
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>' })
     .on("tileerror", () => { if (!navigator.onLine) offline(); }).addTo(map);
+  // Zone de tap = taille du repère : des zones de 44 px se chevaucheraient et ouvriraient le mauvais lieu (la liste garde des cibles de 44 px).
+  const SIZE = { num: 32, home: 28, dot: 24 };
   const pin = (p, n, cls) => L.marker([p.lat, p.lng], { title: p.name, alt: p.name, keyboard: true,
-    icon: L.divIcon({ className: "pin " + cls, html: `<span>${n ?? ""}</span>`, iconSize: [44, 44] }) })
+    zIndexOffset: cls === "home" ? 1e5 : n ? (100 - n) * 1000 : 0, // l'hôtel et les premières étapes au-dessus
+    icon: L.divIcon({ className: "pin " + cls, html: `<span>${n ?? ""}</span>`, iconSize: [SIZE[cls], SIZE[cls]] }) })
     .on("click", () => openPlace(p.id)).addTo(map);
   const day = T.days.find((d) => d.date === date);
   if (day) {
