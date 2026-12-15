@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": 2,
-    "updated": "2026-11-30",
+    "version": 3,
+    "updated": "2026-12-15",
     "language": "fr",
-    "coords_source": "lat/lng : OpenStreetMap (Nominatim), relevés le 7 déc. 2026 et contrôlés un par un (adresse ou nom du lieu, quartier). Corridor de Vasari : tronçon du Ponte Vecchio (relation OSM 21744598). null = non trouvé ou douteux (Giannini : absent d'OSM, adresse sans numéro).",
-    "note": "Données issues de la préparation du voyage avec Claude (conversation du 1er novembre 2026). Horaires et prix relevés à cette date : à revérifier la semaine du départ. Les champs null sont inconnus : ne pas les inventer. v2 (30 nov. 2026) : ajout des conseils de Francesca."
+    "coords_source": "lat/lng : OpenStreetMap (Nominatim), relevés le 7 déc. 2026 et contrôlés un par un (adresse ou nom du lieu, quartier). Corridor de Vasari : tronçon du Ponte Vecchio (relation OSM 21744598). null = non trouvé ou douteux (Giannini : absent d'OSM, adresse sans numéro). Mercato Centrale et De' Neri : relevés le 15 déc. 2026.",
+    "note": "Données issues de la préparation du voyage avec Claude (conversation du 1er novembre 2026). Horaires et prix relevés à cette date : à revérifier la semaine du départ. Les champs null sont inconnus : ne pas les inventer. v2 (30 nov. 2026) : ajout des conseils de Francesca. v3 (15 déc. 2026) : plan pluie, rythme plus lent, budget serré."
   },
   "trip": {
     "title": "Florence, nos 5 ans",
@@ -26,7 +26,7 @@
       "taxi_from_hotel": "09:30"
     },
     "sunset": "≈ 16:40",
-    "weather": "≈ 3 à 11 °C, possible pluie",
+    "weather": "≈ 3 à 11 °C, pluie annoncée samedi et surtout dimanche",
     "hotel_choice": {
       "place_id": "horto-convento",
       "status": "réservé, petit-déjeuner inclus"
@@ -197,7 +197,7 @@
       "hours": "Mar–dim 8h15–18h30, fermé lundi",
       "price": "Offices + Corridor de Vasari ≈ 43–47 €/pers.",
       "why": "Botticelli, Léonard, Caravage.",
-      "tip": "Entrer à 8h15 et filer directement aux salles Botticelli.",
+      "tip": "Créneau de 10h, après le petit-déjeuner. Filer d'abord aux salles Botticelli.",
       "maps_query": "Galleria degli Uffizi, Firenze",
       "photo": {
         "src": "photos/uffizi.jpg",
@@ -242,7 +242,7 @@
       "website": "https://www.firenzecard.it",
       "hours": "Lun, mer–sam 10h–17h ; dim 13h–17h ; fermé mardi",
       "price": "≈ 10–15 €",
-      "why": "Les fresques de Masaccio, début de la Renaissance en peinture.",
+      "why": "Les fresques de Masaccio (vers 1425), dont Adam et Ève chassés du Paradis : le début de la Renaissance en peinture. Michel-Ange venait les copier.",
       "tip": "Réservation obligatoire sur firenzecard.it, créneaux de 30 min. Entrée distincte de l'église.",
       "maps_query": "Cappella Brancacci, Piazza del Carmine, Firenze",
       "photo": {
@@ -288,8 +288,8 @@
       "website": null,
       "hours": "Mar–dim 8h15–18h50, fermé lundi",
       "price": "16 € + 4 € de réservation",
-      "why": "Le David presque pour soi à l'ouverture.",
-      "tip": "Entrer à 8h15, une heure suffit.",
+      "why": "Le David de Michel-Ange, l'immanquable de Florence.",
+      "tip": "Créneau de 10h30 réservé. Une heure suffit. Da Tito est à ≈ 10 min à pied.",
       "maps_query": "Galleria dell'Accademia, Via Ricasoli 58, Firenze",
       "photo": {
         "src": "photos/accademia.jpg",
@@ -302,7 +302,7 @@
       "id": "san-marco",
       "name": "Museo di San Marco",
       "category": "sight",
-      "status": "retenu",
+      "status": "option",
       "area": "San Marco",
       "address": "Piazza San Marco 3, 50121 Firenze",
       "lat": 43.778473,
@@ -348,7 +348,7 @@
       "id": "giardino-bardini",
       "name": "Giardino Bardini",
       "category": "walk",
-      "status": "retenu",
+      "status": "option",
       "area": "Oltrarno / San Niccolò",
       "address": "Via de' Bardi 1r / Costa San Giorgio 2, 50125 Firenze",
       "lat": 43.764212,
@@ -365,7 +365,7 @@
       "id": "san-miniato",
       "name": "San Miniato al Monte",
       "category": "sight",
-      "status": "retenu",
+      "status": "option",
       "area": "Colline de San Miniato",
       "address": "Via delle Porte Sante 34, 50125 Firenze",
       "lat": 43.759814,
@@ -464,9 +464,9 @@
       "lng": 11.260567,
       "phone": null,
       "website": null,
-      "hours": "Ferme normalement le 20/12 (dates 2026 à confirmer)",
+      "hours": "Jusqu'au 20/12 ; ≈ 10h–22h, 23h le week-end selon plusieurs sites (horaires 2026 non confirmés).",
       "price": null,
-      "why": "Ambiance de fin d'année, en passant seulement.",
+      "why": "Ambiance de fin d'année. Les marchés de Noël valent le détour, selon Francesca.",
       "tip": null,
       "maps_query": "Piazza Santa Croce, Firenze",
       "photo": {
@@ -664,7 +664,7 @@
       "hours": "Tous les jours (midi et soir)",
       "price": null,
       "why": "Pizza au levain.",
-      "tip": "Dîner simple du samedi.",
+      "tip": "Pizza du dimanche soir, juste à côté de l'hôtel.",
       "maps_query": "Berberè, Piazza de' Nerli, Firenze",
       "dishes": [
         "pizza"
@@ -708,7 +708,7 @@
       "id": "osteria-enoteca",
       "name": "Osteria dell'Enoteca",
       "category": "restaurant",
-      "status": "retenu (dîner des 5 ans)",
+      "status": "retiré",
       "area": "Via Romana (Oltrarno)",
       "address": "Via Romana 70r, 50125 Firenze",
       "lat": 43.764024,
@@ -718,7 +718,7 @@
       "hours": "Ven–lun 12h–14h30 et 19h–22h30 ; fermé mar–jeu",
       "price": "≈ 80–100 €/pers. avec le vin",
       "why": "Voûtes de briques, nappes blanches, viande au feu de bois, mur de vins.",
-      "tip": "Dire « È il nostro anniversario » en réservant.",
+      "tip": "Retiré : trop cher pour notre budget. Dire « È il nostro anniversario » en réservant.",
       "maps_query": "Osteria dell'Enoteca, Via Romana 70r, Firenze"
     },
     {
@@ -835,6 +835,40 @@
         "license": "CC BY 2.0",
         "source": "https://commons.wikimedia.org/wiki/File:At_Nerbone%2C_the_central_market_in_Florence_-_serving_bollito_di_manzi_and_tripe_sandwiches_%2816821894141%29.jpg"
       }
+    },
+    {
+      "id": "mercato-centrale",
+      "name": "Mercato Centrale",
+      "category": "restaurant",
+      "status": "retenu",
+      "area": "San Lorenzo",
+      "address": "Piazza del Mercato Centrale, 50123 Firenze",
+      "lat": 43.776584,
+      "lng": 11.253208,
+      "phone": null,
+      "website": null,
+      "hours": "Étage (halle à manger) : tous les jours, ≈ 9h–23h ou minuit selon les sources. Rez-de-chaussée (marché) : lun–sam le matin, fermé le dimanche.",
+      "price": null,
+      "why": "La grande halle à manger de l'étage : comptoirs de pizza, pâtes fraîches, fromages et vin, grandes tablées. Très animé.",
+      "tip": "Connu et touristique, plein aux heures des repas : il faut chercher une place. Nerbone est au rez-de-chaussée.",
+      "maps_query": "Mercato Centrale, Firenze"
+    },
+    {
+      "id": "de-neri",
+      "name": "Panetteria e Stuzzicheria De' Neri",
+      "category": "restaurant",
+      "status": "option",
+      "area": "Santa Croce",
+      "address": "Via dei Neri 18r, 50122 Firenze",
+      "lat": 43.767951,
+      "lng": 11.2589,
+      "phone": "+39 055 7609902",
+      "website": null,
+      "hours": null,
+      "price": null,
+      "why": "Schiacciata croustillante dehors, moelleuse dedans, parts généreuses : 4,5 à 4,8/5 sur des milliers d'avis. Connue grâce à TikTok, mais la bonne alternative à la file d'All'Antico Vinaio, et moins chère selon des clients.",
+      "tip": "Petit et plein aux heures de pointe : on mange debout ou on emporte. À 3 min du marché de Noël. Les plus cités : La Firenze, La Golosona, mortadelle et pesto de pistache. Numéro trouvé sur une seule source.",
+      "maps_query": "Panetteria e Stuzzicheria De' Neri, Via dei Neri 18r, Firenze"
     },
     {
       "id": "gelateria-passera",
@@ -1008,7 +1042,7 @@
       "id": "perseus",
       "name": "Perseus",
       "category": "restaurant",
-      "status": "retenu",
+      "status": "option",
       "area": "Piazza della Libertà (nord du centre)",
       "address": "Viale Don Giovanni Minzoni 10R, 50129 Firenze",
       "why": "La bistecca alla fiorentina, servie sur planche, dans une salle fréquentée par les Florentins. Conseil de Francesca, une amie qui a vécu près de Florence.",
@@ -1045,11 +1079,11 @@
       "id": "loggia-roof-bar",
       "name": "Loggia Roof Bar (Hotel Palazzo Guadagni)",
       "category": "bar",
-      "status": "retenu",
+      "status": "retiré",
       "area": "Santo Spirito",
       "address": "Piazza Santo Spirito 9, 50125 Firenze",
       "why": "L'apéritif sur la loggia Renaissance, vue sur les toits et Santo Spirito. Francesca y est allée avec Pierre. Conseil de Francesca, une amie qui a vécu près de Florence.",
-      "tip": "Réservation obligatoire sur leur site. Par l'entrée principale, suivre l'hôtel et prendre l'ascenseur jusqu'au dernier étage.",
+      "tip": "Retiré : pas de rooftop sous la pluie. Réservation obligatoire sur leur site. Par l'entrée principale, suivre l'hôtel et prendre l'ascenseur jusqu'au dernier étage.",
       "maps_query": "Loggia Roof Bar, Palazzo Guadagni, Piazza Santo Spirito 9, Firenze",
       "photo": {
         "src": "photos/loggia-roof-bar.jpg",
@@ -1071,7 +1105,7 @@
       "id": "piazzale-michelangelo",
       "name": "Piazzale Michelangelo",
       "category": "walk",
-      "status": "retenu",
+      "status": "option",
       "area": "Colline de San Miniato",
       "address": "Piazzale Michelangelo, 50125 Firenze",
       "why": "Toute Florence d'en haut, superbe au coucher du soleil. Touristique et très fréquenté, mais ça vaut la montée. Conseil de Francesca, une amie qui a vécu près de Florence.",
@@ -1125,205 +1159,149 @@
           "time": "22:45",
           "place_id": "ponte-santa-trinita",
           "title": "Le Ponte Vecchio de nuit",
-          "note": "La plus belle vue, sans la foule."
+          "note": "La plus belle vue, sans la foule. Si la pluie le permet."
         }
       ]
     },
     {
       "date": "2026-12-19",
       "label": "Sam. 19",
-      "title": "Les Offices sans la foule, puis l'Oltrarno",
+      "title": "Les Offices, puis le marché de Noël",
       "steps": [
         {
-          "time": "07:45",
+          "time": "08:30",
+          "place_id": "horto-convento",
+          "title": "Petit-déjeuner à l'hôtel",
+          "note": "Sans se presser."
+        },
+        {
+          "time": "09:30",
           "place_id": null,
-          "title": "Marche le long de l'Arno",
-          "note": "Café debout au comptoir en route."
+          "title": "Balade le long de l'Arno",
+          "note": "≈ 25 min à pied jusqu'aux Offices."
         },
         {
-          "time": "08:15",
+          "time": "10:00",
           "place_id": "uffizi",
-          "title": "Galerie des Offices à l'ouverture",
-          "note": "Botticelli d'abord."
+          "title": "Galerie des Offices",
+          "note": "Créneau réservé. Botticelli d'abord."
         },
         {
-          "time": "10:30",
+          "time": "12:00",
           "place_id": "corridoio-vasariano",
           "title": "Corridor de Vasari",
-          "note": "Sortie côté Boboli.",
+          "note": "Créneau au moins 2 h après l'entrée aux Offices. Sortie côté Boboli.",
           "highlight": true
         },
         {
-          "time": "11:30",
-          "place_id": null,
-          "title": "Via Romana jusqu'à Porta Romana",
-          "note": "Artisans et antiquaires."
-        },
-        {
-          "time": "12:30",
+          "time": "13:15",
           "place_id": "da-ruggero",
           "title": "Déjeuner",
-          "note": "Réservé. Plan rapide : schiacciata chez I Fratellini.",
+          "note": "À réserver. ≈ 15 min à pied depuis Boboli. Plan rapide et moins cher : schiacciata chez I Fratellini.",
           "alternatives": [
             "fratellini"
           ]
         },
         {
-          "time": "14:30",
-          "place_id": "santo-spirito",
-          "title": "Piazza della Passera, Via Maggio, Santo Spirito",
-          "note": null
-        },
-        {
-          "time": "15:30",
-          "place_id": "brancacci",
-          "title": "Chapelle Brancacci",
-          "note": "Créneau de 30 min réservé."
-        },
-        {
-          "time": "16:30",
+          "time": "14:45",
           "place_id": null,
-          "title": "Coucher de soleil sur l'Arno",
-          "note": "Puis pause à l'hôtel."
+          "title": "Après-midi libre",
+          "note": "Pause à l'hôtel, Santo Spirito et une glace, ou chocolat chaud chez Robiglio. S'il fait sec : coucher de soleil au Piazzale Michelangelo vers 16h40 (taxi pour monter), puis descente à pied par San Niccolò jusqu'au marché (≈ 25–30 min).",
+          "alternatives": [
+            "santo-spirito",
+            "gelateria-passera",
+            "robiglio",
+            "piazzale-michelangelo"
+          ],
+          "alt_label": "Au choix"
         },
         {
-          "time": "19:30",
-          "place_id": "loggia-roof-bar",
-          "title": "Apéritif sur les toits",
-          "note": "Réservation obligatoire. Plan B : Le Volpi e l'Uva.",
-          "alternatives": [
-            "le-volpi-e-luva"
-          ]
+          "time": "17:00",
+          "place_id": "mercato-natale-santa-croce",
+          "title": "Marché de Noël de Santa Croce",
+          "note": "À la nuit tombée, dernier week-end du marché.",
+          "highlight": true
         },
         {
-          "time": "20:45",
-          "place_id": "perseus",
-          "title": "Bistecca alla fiorentina",
-          "note": "À réserver. Taxi conseillé (≈ 35 min à pied). Plus simple : Berberè ou I'Brindellone.",
+          "time": "19:00",
+          "place_id": "mercato-centrale",
+          "title": "Dîner au Mercato Centrale",
+          "note": "≈ 15 min à pied depuis Santa Croce. Retour en taxi. Options : schiacciata chez De' Neri, à 3 min du marché, ou bistecca chez Perseus (à réserver, taxi).",
           "alternatives": [
-            "berbere",
-            "brindellone"
-          ]
+            "de-neri",
+            "perseus"
+          ],
+          "alt_label": "Options"
         }
       ]
     },
     {
       "date": "2026-12-20",
       "label": "Dim. 20",
-      "title": "Le David, les collines, le dîner des 5 ans",
+      "title": "Le David, Brancacci, une soirée tranquille",
       "steps": [
         {
-          "time": "08:15",
+          "time": "09:00",
+          "place_id": "horto-convento",
+          "title": "Petit-déjeuner à l'hôtel",
+          "note": "Grasse matinée."
+        },
+        {
+          "time": "10:30",
           "place_id": "accademia",
-          "title": "Le David à l'ouverture",
-          "note": "Taxi conseillé depuis l'Horto (≈ 28 min à pied)."
+          "title": "Le David",
+          "note": "Créneau réservé. Taxi depuis l'hôtel. Une heure suffit.",
+          "highlight": true
         },
         {
-          "time": "09:30",
-          "place_id": "san-marco",
-          "title": "Museo di San Marco",
-          "note": "Vérifier l'ouverture ce dimanche."
-        },
-        {
-          "time": "11:00",
-          "place_id": "annunziata",
-          "title": "Piazza Santissima Annunziata",
-          "note": "Puis Via San Gallo, 10 min."
-        },
-        {
-          "time": "12:15",
+          "time": "12:30",
           "place_id": "da-tito",
           "title": "Déjeuner florentin",
-          "note": "À réserver. Puis ≈ 30 min à pied jusqu'au Giardino Bardini.",
-          "alternatives": [
-            "zeb"
-          ]
+          "note": "À réserver. Conseil de Francesca. ≈ 10 min à pied de l'Accademia."
         },
         {
-          "time": "14:15",
-          "place_id": "giardino-bardini",
-          "title": "Giardino Bardini",
-          "note": null
-        },
-        {
-          "time": "15:45",
-          "place_id": null,
-          "title": "Via del Monte alle Croci",
-          "note": "Ruelle bordée d'oliviers."
-        },
-        {
-          "time": "16:15",
-          "place_id": "piazzale-michelangelo",
-          "title": "Coucher de soleil au Piazzale Michelangelo",
-          "note": "Vers 16h40. Du monde, mais la vue en vaut la peine."
-        },
-        {
-          "time": "16:55",
-          "place_id": "san-miniato",
-          "title": "San Miniato, à la tombée de la nuit",
-          "note": "10 min plus haut, la même vue au calme."
-        },
-        {
-          "time": "17:30",
-          "place_id": "san-miniato",
-          "title": "Messe chantée en grégorien",
-          "note": "Horaire à revérifier.",
-          "highlight": true
+          "time": "15:00",
+          "place_id": "brancacci",
+          "title": "Chapelle Brancacci",
+          "note": "Taxi pour rentrer, puis 10 min à pied de l'hôtel. Créneau de 30 min réservé."
         },
         {
           "time": "18:30",
-          "place_id": null,
-          "title": "Descente vers San Niccolò, taxi à l'hôtel",
-          "note": null
+          "place_id": "il-santino",
+          "title": "Un verre",
+          "note": "Sans réservation, 10 min à pied. Ou Pitti Gola, ou le bar de l'hôtel.",
+          "alternatives": [
+            "pitti-gola"
+          ],
+          "alt_label": "Ou"
         },
         {
-          "time": "20:30",
-          "place_id": "osteria-enoteca",
-          "title": "Dîner des 5 ans",
-          "note": "Le soir de nos 5 ans.",
+          "time": "20:00",
+          "place_id": "berbere",
+          "title": "Pizza",
+          "note": "Juste à côté de l'hôtel. Plan B : I'Brindellone.",
           "alternatives": [
-            "degusteria-italiana",
-            "saporium"
-          ],
-          "highlight": true
+            "brindellone"
+          ]
         }
       ]
     },
     {
       "date": "2026-12-21",
       "label": "Lun. 21",
-      "title": "Dernier café et départ",
+      "title": "Petit-déjeuner et départ",
       "steps": [
         {
-          "time": "07:30",
+          "time": "08:00",
           "place_id": "horto-convento",
-          "title": "Valises à la réception",
-          "note": "Réserver le taxi de 9h30 la veille."
-        },
-        {
-          "time": "07:45",
-          "place_id": "ditta-artigianale",
-          "title": "Café et cornetto",
-          "note": null
-        },
-        {
-          "time": "08:15",
-          "place_id": "duomo",
-          "title": "Ponte Vecchio, Signoria, Duomo presque déserts",
-          "note": "La photo à deux sans personne.",
-          "highlight": true
-        },
-        {
-          "time": "09:00",
-          "place_id": "horto-convento",
-          "title": "Retour à l'hôtel en taxi",
-          "note": null
+          "title": "Petit-déjeuner à l'hôtel",
+          "note": "Valises prêtes. Réserver le taxi de 9h30 la veille."
         },
         {
           "time": "09:30",
           "place_id": "aeroport",
           "title": "Taxi pour l'aéroport",
-          "note": "Arrivée vers 10h00, vol à 11h30."
+          "note": "≈ 20 min. À l'aéroport vers 10h, vol à 11h30."
         }
       ]
     }
@@ -1344,8 +1322,8 @@
       "place_id": "uffizi",
       "label": "Offices + Corridor de Vasari",
       "date": "2026-12-19",
-      "time": "08:15 / ≈ 10:30",
-      "how": "uffizi.it (billets nominatifs)",
+      "time": "10:00 / ≈ 12:00",
+      "how": "uffizi.it (billets nominatifs ; créneau du Corridor au moins 2 h après l'entrée)",
       "status": "à faire",
       "confirmation": null
     },
@@ -1353,8 +1331,8 @@
       "id": "r-brancacci",
       "place_id": "brancacci",
       "label": "Chapelle Brancacci",
-      "date": "2026-12-19",
-      "time": "15:30",
+      "date": "2026-12-20",
+      "time": "15:00",
       "how": "firenzecard.it",
       "status": "à faire",
       "confirmation": null
@@ -1364,7 +1342,7 @@
       "place_id": "accademia",
       "label": "Galleria dell'Accademia",
       "date": "2026-12-20",
-      "time": "08:15",
+      "time": "10:30",
       "how": "Site officiel du musée",
       "status": "à faire",
       "confirmation": null
@@ -1384,38 +1362,8 @@
       "place_id": "da-ruggero",
       "label": "Déjeuner Da Ruggero",
       "date": "2026-12-19",
-      "time": "12:30",
+      "time": "13:15",
       "how": "Téléphone +39 055 220542",
-      "status": "à faire",
-      "confirmation": null
-    },
-    {
-      "id": "r-enoteca",
-      "place_id": "osteria-enoteca",
-      "label": "Dîner des 5 ans",
-      "date": "2026-12-20",
-      "time": "20:30",
-      "how": "Téléphone +39 055 228 6018",
-      "status": "à faire",
-      "confirmation": null
-    },
-    {
-      "id": "r-loggia",
-      "place_id": "loggia-roof-bar",
-      "label": "Apéritif au Loggia Roof Bar",
-      "date": "2026-12-19",
-      "time": "19:30",
-      "how": "Site palazzoguadagni.com",
-      "status": "à faire",
-      "confirmation": null
-    },
-    {
-      "id": "r-perseus",
-      "place_id": "perseus",
-      "label": "Dîner bistecca chez Perseus",
-      "date": "2026-12-19",
-      "time": "20:45",
-      "how": "Téléphone +39 055 588226",
       "status": "à faire",
       "confirmation": null
     },
@@ -1424,7 +1372,7 @@
       "place_id": "da-tito",
       "label": "Déjeuner Da Tito",
       "date": "2026-12-20",
-      "time": "12:15",
+      "time": "12:30",
       "how": "Téléphone (numéro à vérifier)",
       "status": "à faire",
       "confirmation": null
@@ -1508,11 +1456,14 @@
   ],
   "open_questions": [],
   "decisions": [
-    "Dîner des 5 ans : dimanche 20 à l'Osteria dell'Enoteca.",
+    "Dîner des 5 ans : abandonné (notre date est le 17 décembre) ; restos sympas sans trop dépenser.",
     "Vendredi soir : Alla Vecchia Bettola, Sabatino en plan B.",
     "Hôtel : Horto Convento réservé, petit-déjeuner inclus.",
     "Locale Firenze : reste retiré.",
-    "Photos : photos libres de droits (Wikimedia Commons), une par lieu, mises en cache pour le hors ligne."
+    "Photos : photos libres de droits (Wikimedia Commons), une par lieu, mises en cache pour le hors ligne.",
+    "Plan pluie (15 déc.) : une grosse chose par demi-journée, petit-déjeuner à l'hôtel sans se presser.",
+    "Samedi : Offices à 10h, marché de Noël, dîner au Mercato Centrale. Dimanche : le David à 10h30, Da Tito, Brancacci, pizza chez Berberè.",
+    "Retirés : Loggia Roof Bar, Osteria dell'Enoteca (trop cher). En option : Perseus, Piazzale Michelangelo, I Fratellini, De' Neri."
   ],
   "dishes": [
     {

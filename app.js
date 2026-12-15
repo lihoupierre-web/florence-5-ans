@@ -79,7 +79,7 @@ function resaTag(p, date) {
 }
 const altsHtml = (s) => {
   const alts = (s.alternatives || []).map((id) => placeById[id]).filter(Boolean);
-  return alts.length ? `<div class="alts">Sinon ${alts.map((a) => `<button data-place="${esc(a.id)}">${esc(a.name)}</button>`).join("")}</div>` : "";
+  return alts.length ? `<div class="alts">${esc(s.alt_label || "Sinon")} ${alts.map((a) => `<button data-place="${esc(a.id)}">${esc(a.name)}</button>`).join("")}</div>` : "";
 };
 
 // Étape mise en avant (en ce moment, ou moment fort) : grande carte avec photo.
