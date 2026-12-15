@@ -25,6 +25,7 @@ const PATHS = {
   phone: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>',
   web: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>',
   apple: '<path d="M12 2l7 19-7-4-7 4z"/>',
+  bus: '<rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14M8 18v3M16 18v3"/><circle cx="8.5" cy="14.5" r=".6"/><circle cx="15.5" cy="14.5" r=".6"/>',
   clock: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
   tag: '<path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1"/>',
   info: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>',
@@ -61,6 +62,8 @@ function links(p) {
     walk: `https://www.google.com/maps/dir/?api=1&destination=${q}&travelmode=walking`,
     google: `https://www.google.com/search?q=${enc(p.name + " Firenze")}`,
     apple: `https://maps.apple.com/?q=${q}`,
+    // Citymapper (marche + bus/tram) : ouvre l'appli si elle est installée, sinon le site ; il lui faut des coordonnées.
+    citymapper: hasXY(p) ? `https://citymapper.com/directions?endcoord=${p.lat},${p.lng}&endname=${enc(p.name)}${p.address ? `&endaddress=${enc(p.address)}` : ""}` : null,
   };
 }
 
@@ -92,7 +95,7 @@ function heroHtml(s, now) {
       <p class="hero-k">${esc(s.time)} · ${now ? "En ce moment" : "Moment fort"}</p>
       <h3>${esc(s.title)}${resaTag(p, s.date)}</h3>${place}
       ${s.note ? `<p class="note">${esc(s.note)}</p>` : ""}
-      ${p ? `<div class="hero-go"><a class="pill dark" href="${links(p).walk}" target="_blank" rel="noopener">${ic("walk")} À pied</a><button class="pill" data-place="${esc(p.id)}">${ic("info")} Détails</button></div>` : ""}
+      ${p ? `<div class="hero-go"><a class="pill dark" href="${links(p).walk}" target="_blank" rel="noopener">${ic("walk")} À pied</a>${links(p).citymapper ? `<a class="pill" href="${links(p).citymapper}" target="_blank" rel="noopener">${ic("bus")} Citymapper</a>` : ""}<button class="pill" data-place="${esc(p.id)}">${ic("info")} Détails</button></div>` : ""}
       ${altsHtml(s)}
     </div></li>`;
 }
@@ -298,7 +301,7 @@ function openPlace(id) {
       <h2 id="sheet-title">${esc(p.name)}${resaTag(p)}</h2>
       ${p.why ? `<p class="sub">${esc(p.why)}</p>` : ""}
       <div class="acts">
-        ${act(l.walk, "walk", "À pied", true)}${act(l.maps, "map", "Carte")}${act(l.google, "star", "Photos, avis")}
+        ${act(l.walk, "walk", "À pied", true)}${l.citymapper ? act(l.citymapper, "bus", "Citymapper") : ""}${act(l.maps, "map", "Carte")}${act(l.google, "star", "Photos, avis")}
         ${p.phone ? act(telHref(p.phone), "phone", "Appeler") : ""}${p.website ? act(esc(p.website), "web", "Site") : ""}
         ${apple ? act(l.apple, "apple", "Plans") : ""}
       </div>
