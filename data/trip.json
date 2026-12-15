@@ -239,11 +239,11 @@
       "lat": 43.767752,
       "lng": 11.243657,
       "phone": null,
-      "website": "https://www.firenzecard.it",
+      "website": "https://ticketsmuseums.comune.fi.it/4_cappella-brancacci/",
       "hours": "Lun, mer–sam 10h–17h ; dim 13h–17h ; fermé mardi",
-      "price": "≈ 10–15 €",
+      "price": "9 € (billetterie officielle)",
       "why": "Les fresques de Masaccio (vers 1425), dont Adam et Ève chassés du Paradis : le début de la Renaissance en peinture. Michel-Ange venait les copier.",
-      "tip": "Réservation obligatoire sur firenzecard.it, créneaux de 30 min. Entrée distincte de l'église.",
+      "tip": "Réservation obligatoire sur la billetterie des musées de la ville (10 personnes max par créneau de 30 min). Entrée distincte de l'église.",
       "maps_query": "Cappella Brancacci, Piazza del Carmine, Firenze",
       "photo": {
         "src": "photos/brancacci.jpg",
@@ -287,7 +287,7 @@
       "phone": null,
       "website": null,
       "hours": "Mar–dim 8h15–18h50, fermé lundi",
-      "price": "16 € + 4 € de réservation",
+      "price": "20 € depuis le 1er févr. 2026 (selon le ministère de la Culture) ; billet combiné avec le Bargello 26 €, valable 48 h",
       "why": "Le David de Michel-Ange, l'immanquable de Florence.",
       "tip": "Créneau de 10h30 réservé. Une heure suffit. Da Tito est à ≈ 10 min à pied.",
       "maps_query": "Galleria dell'Accademia, Via Ricasoli 58, Firenze",
@@ -850,7 +850,7 @@
       "hours": "Étage (halle à manger) : tous les jours, ≈ 9h–23h ou minuit selon les sources. Rez-de-chaussée (marché) : lun–sam le matin, fermé le dimanche.",
       "price": null,
       "why": "La grande halle à manger de l'étage : comptoirs de pizza, pâtes fraîches, fromages et vin, grandes tablées. Très animé.",
-      "tip": "Connu et touristique, plein aux heures des repas : il faut chercher une place. Nerbone est au rez-de-chaussée.",
+      "tip": "Connu et touristique, plein aux heures des repas : il faut chercher une place. Nerbone est au rez-de-chaussée. ≈ 24 min à pied de l'hôtel, 18 min depuis Santa Croce.",
       "maps_query": "Mercato Centrale, Firenze"
     },
     {
@@ -1314,6 +1314,7 @@
       "date": "2026-12-18",
       "time": null,
       "how": "Revolut Stays, payer avec les points ; puis confirmation par e-mail. Reconfirmer par e-mail une semaine avant (vers le 11 déc.).",
+      "url": null,
       "status": "fait",
       "confirmation": null
     },
@@ -1323,7 +1324,8 @@
       "label": "Offices + Corridor de Vasari",
       "date": "2026-12-19",
       "time": "10:00 / ≈ 12:00",
-      "how": "uffizi.it (billets nominatifs ; créneau du Corridor au moins 2 h après l'entrée)",
+      "how": "tickets.uffizi.it : billet Offices avec supplément Corridor, nominatif (pièce d'identité), 5 billets max par commande. Corridor au moins 2 h après l'entrée aux Offices. Téléphone +39 055 0354135",
+      "url": "https://tickets.uffizi.it",
       "status": "à faire",
       "confirmation": null
     },
@@ -1333,7 +1335,8 @@
       "label": "Chapelle Brancacci",
       "date": "2026-12-20",
       "time": "15:00",
-      "how": "firenzecard.it",
+      "how": "Billetterie officielle des musées de la ville : obligatoire, 10 personnes max par créneau de 30 min. Téléphone +39 055 2768224",
+      "url": "https://ticketsmuseums.comune.fi.it/4_cappella-brancacci/",
       "status": "à faire",
       "confirmation": null
     },
@@ -1343,7 +1346,8 @@
       "label": "Galleria dell'Accademia",
       "date": "2026-12-20",
       "time": "10:30",
-      "how": "Site officiel du musée",
+      "how": "Site officiel du musée (billetterie b-ticket), créneaux tous les quarts d'heure. Téléphone +39 055 294883",
+      "url": "https://www.galleriaaccademiafirenze.it",
       "status": "à faire",
       "confirmation": null
     },
@@ -1354,6 +1358,7 @@
       "date": "2026-12-18",
       "time": "21:00",
       "how": "Téléphone +39 055 224158",
+      "url": null,
       "status": "à faire",
       "confirmation": null
     },
@@ -1364,6 +1369,7 @@
       "date": "2026-12-19",
       "time": "13:15",
       "how": "Téléphone +39 055 220542",
+      "url": null,
       "status": "à faire",
       "confirmation": null
     },
@@ -1373,7 +1379,8 @@
       "label": "Déjeuner Da Tito",
       "date": "2026-12-20",
       "time": "12:30",
-      "how": "Téléphone (numéro à vérifier)",
+      "how": "Téléphone +39 055 472475 (numéro trouvé sur une seule source)",
+      "url": null,
       "status": "à faire",
       "confirmation": null
     }

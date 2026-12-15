@@ -242,7 +242,8 @@ function viewResas() {
       <label class="field">Note<textarea data-field="note">${esc(s.note)}</textarea></label>
       <span class="saved" aria-live="polite"></span>
       <div class="row-btns">
-        ${phone ? `<a class="pill dark" href="${telHref(phone[0])}">${ic("phone")} Appeler</a>` : ""}
+        ${r.url ? `<a class="pill dark" href="${esc(r.url)}" target="_blank" rel="noopener">${ic("web")} Réserver en ligne</a>` : ""}
+        ${phone ? `<a class="pill${r.url ? "" : " dark"}" href="${telHref(phone[0])}">${ic("phone")} Appeler</a>` : ""}
         ${p ? `<button class="pill" data-place="${esc(p.id)}">${ic("info")} Fiche du lieu</button>` : ""}
       </div>
     </li>`;
