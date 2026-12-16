@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#2E5E4E"/>
-  <!-- Coupole du Duomo stylisée, marbre rose et blanc -->
-  <path d="M136 360 C136 250 186 172 256 160 C326 172 376 250 376 360 Z" fill="#C47467"/>
-  <path d="M256 160 V360 M206 178 C190 230 186 300 188 360 M306 178 C322 230 326 300 324 360" stroke="#F5F5F1" stroke-width="10" fill="none"/>
-  <rect x="232" y="118" width="48" height="46" rx="6" fill="#F5F5F1"/>
-  <path d="M244 118 L256 82 L268 118 Z" fill="#F5F5F1"/>
-  <rect x="112" y="356" width="288" height="34" rx="6" fill="#F5F5F1"/>
-  <text x="256" y="452" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-style="italic" fill="#F5F5F1">5 ans</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Ponte Vecchio au soleil couchant, marbres du Duomo -->
+  <rect width="100" height="100" fill="#F5F5F1"/>
+  <g id="pont">
+    <circle cx="72" cy="30" r="9" fill="#A4554B"/>
+    <path d="M12 44 H22 V38 H32 V42 H44 V36 H56 V41 H68 V38 H78 V44 H88 V62 H12 Z" fill="#2E5E4E"/>
+    <path d="M18 62 Q30 50 42 62 Z M42 62 Q50 54 58 62 Z M58 62 Q70 50 82 62 Z" fill="#F5F5F1"/>
+    <rect x="12" y="62" width="76" height="4" fill="#2E5E4E"/>
+    <path d="M14 74 H86 M24 81 H76" stroke="#2E5E4E" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
 </svg>
