@@ -197,7 +197,7 @@
       "hours": "Mar–dim 8h15–18h30, fermé lundi",
       "price": "Offices seuls 29 € en ligne ; Offices + Corridor 47 € en ligne (43 € sur place le jour même), tarifs 2026",
       "why": "Botticelli, Léonard, Caravage.",
-      "tip": "Créneau de 10h, après le petit-déjeuner. Filer d'abord aux salles Botticelli.",
+      "tip": "Réservé le 19 à 10h30 (billet nominatif : pièce d'identité). Filer d'abord aux salles Botticelli.",
       "maps_query": "Galleria degli Uffizi, Firenze",
       "photo": {
         "src": "photos/uffizi.jpg",
@@ -210,7 +210,7 @@
       "id": "corridoio-vasariano",
       "name": "Corridor de Vasari",
       "category": "sight",
-      "status": "retenu",
+      "status": "option",
       "area": "Offices → Ponte Vecchio → Boboli",
       "address": "Accès par la Galerie des Offices",
       "lat": 43.767993,
@@ -1192,26 +1192,26 @@
           "note": "Sans se presser."
         },
         {
-          "time": "09:30",
+          "time": "09:45",
           "place_id": null,
           "title": "Balade le long de l'Arno",
           "note": "≈ 25 min à pied jusqu'aux Offices."
         },
         {
-          "time": "10:00",
+          "time": "10:30",
           "place_id": "uffizi",
           "title": "Galerie des Offices",
-          "note": "Créneau réservé. Botticelli d'abord."
-        },
-        {
-          "time": "12:00",
-          "place_id": "corridoio-vasariano",
-          "title": "Corridor de Vasari",
-          "note": "Créneau au moins 2 h après l'entrée aux Offices. Sortie côté Boboli.",
+          "note": "Réservé à 10h30. Botticelli d'abord. Une visite à votre rythme.",
           "highlight": true
         },
         {
           "time": "13:00",
+          "place_id": null,
+          "title": "Traversée du Ponte Vecchio",
+          "note": "Puis Via Guicciardini vers Santo Spirito, ≈ 15 min à pied."
+        },
+        {
+          "time": "13:30",
           "place_id": "s-forno",
           "title": "Déjeuner léger",
           "note": "Panini et gâteaux, à ≈ 10 min à pied de Pitti. Ou schiacciata chez I Fratellini (conseil de Francesca).",
@@ -1338,12 +1338,12 @@
     {
       "id": "r-uffizi",
       "place_id": "uffizi",
-      "label": "Offices + Corridor de Vasari",
+      "label": "Galerie des Offices",
       "date": "2026-12-19",
-      "time": "Corridor ≈ 12:00 (Offices 10:00)",
-      "how": "Un seul billet sur la page « Vasari Corridor » de tickets.uffizi.it : il comprend les Offices et le Corridor. L'heure choisie est celle du Corridor (≈ 12h) ; entrer aux Offices au moins 2 h avant. 47 € par personne en ligne, nominatif, non remboursable, 5 billets max. Ne pas prendre le billet « The Uffizi - Entrance tickets » (Offices seuls, 29 €). Téléphone +39 055 0354135",
-      "url": "https://tickets.uffizi.it/event/29FEF3C5-6762-36AB-3875-019C52B1665C?lang=fr",
-      "status": "à faire",
+      "time": "10:30",
+      "how": "Réservé sur tickets.uffizi.it (Offices seuls, sans le Corridor). Billet nominatif : prendre une pièce d'identité. Téléphone +39 055 0354135",
+      "url": "https://tickets.uffizi.it/event/D43F5443-D676-F857-0904-0199CA8D9B74?lang=fr",
+      "status": "fait",
       "confirmation": null
     },
     {
@@ -1467,7 +1467,8 @@
     "Samedi : Offices à 10h, marché de Noël, dîner au Mercato Centrale. Dimanche : le David à 10h30, Da Tito, Brancacci, pizza chez Berberè.",
     "Retirés : Loggia Roof Bar, Osteria dell'Enoteca (trop cher). En option : Perseus, Piazzale Michelangelo, I Fratellini, De' Neri.",
     "Repas (16 déc.) : une seule trattoria traditionnelle (Bettola, vendredi). Samedi midi léger (S.Forno ou Fratellini), samedi soir carbonara et tiramisu à l'Osteria del Proconsolo, dimanche midi Mercato Centrale. Da Ruggero et Da Tito en option.",
-    "Chapelle Brancacci (16 déc.) : en option dimanche, à décider avec Tessa ; pas réservée pour l'instant."
+    "Chapelle Brancacci (16 déc.) : en option dimanche, à décider avec Tessa ; pas réservée pour l'instant.",
+    "Offices (16 déc.) : réservés le 19 à 10h30, sans le Corridor de Vasari (murs nus depuis la rénovation, +18 €/pers., créneau contraignant)."
   ],
   "dishes": [
     {
