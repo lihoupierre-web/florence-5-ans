@@ -233,7 +233,7 @@
       "id": "brancacci",
       "name": "Chapelle Brancacci",
       "category": "sight",
-      "status": "retenu",
+      "status": "option",
       "area": "Piazza del Carmine (Oltrarno)",
       "address": "Piazza del Carmine 14, 50124 Firenze",
       "lat": 43.767752,
@@ -1279,8 +1279,8 @@
         {
           "time": "15:00",
           "place_id": "brancacci",
-          "title": "Chapelle Brancacci",
-          "note": "Taxi depuis le Mercato Centrale, puis 10 min à pied de l'hôtel. Créneau de 30 min réservé."
+          "title": "Option : chapelle Brancacci",
+          "note": "À voir avec Tessa. Sinon, taxi et pause à l'hôtel. Réservation obligatoire (créneau de 30 min), à 10 min à pied de l'hôtel."
         },
         {
           "time": "18:30",
@@ -1343,17 +1343,6 @@
       "time": "Corridor ≈ 12:00 (Offices 10:00)",
       "how": "Un seul billet sur la page « Vasari Corridor » de tickets.uffizi.it : il comprend les Offices et le Corridor. L'heure choisie est celle du Corridor (≈ 12h) ; entrer aux Offices au moins 2 h avant. 47 € par personne en ligne, nominatif, non remboursable, 5 billets max. Ne pas prendre le billet « The Uffizi - Entrance tickets » (Offices seuls, 29 €). Téléphone +39 055 0354135",
       "url": "https://tickets.uffizi.it/event/29FEF3C5-6762-36AB-3875-019C52B1665C?lang=fr",
-      "status": "à faire",
-      "confirmation": null
-    },
-    {
-      "id": "r-brancacci",
-      "place_id": "brancacci",
-      "label": "Chapelle Brancacci",
-      "date": "2026-12-20",
-      "time": "15:00",
-      "how": "Billetterie officielle des musées de la ville : obligatoire, 10 personnes max par créneau de 30 min. Téléphone +39 055 2768224",
-      "url": "https://ticketsmuseums.comune.fi.it/4_cappella-brancacci/",
       "status": "à faire",
       "confirmation": null
     },
@@ -1477,7 +1466,8 @@
     "Plan pluie (15 déc.) : une grosse chose par demi-journée, petit-déjeuner à l'hôtel sans se presser.",
     "Samedi : Offices à 10h, marché de Noël, dîner au Mercato Centrale. Dimanche : le David à 10h30, Da Tito, Brancacci, pizza chez Berberè.",
     "Retirés : Loggia Roof Bar, Osteria dell'Enoteca (trop cher). En option : Perseus, Piazzale Michelangelo, I Fratellini, De' Neri.",
-    "Repas (16 déc.) : une seule trattoria traditionnelle (Bettola, vendredi). Samedi midi léger (S.Forno ou Fratellini), samedi soir carbonara et tiramisu à l'Osteria del Proconsolo, dimanche midi Mercato Centrale. Da Ruggero et Da Tito en option."
+    "Repas (16 déc.) : une seule trattoria traditionnelle (Bettola, vendredi). Samedi midi léger (S.Forno ou Fratellini), samedi soir carbonara et tiramisu à l'Osteria del Proconsolo, dimanche midi Mercato Centrale. Da Ruggero et Da Tito en option.",
+    "Chapelle Brancacci (16 déc.) : en option dimanche, à décider avec Tessa ; pas réservée pour l'instant."
   ],
   "dishes": [
     {
