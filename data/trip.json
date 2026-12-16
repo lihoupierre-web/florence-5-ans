@@ -3,7 +3,7 @@
     "version": 3,
     "updated": "2026-12-15",
     "language": "fr",
-    "coords_source": "lat/lng : OpenStreetMap (Nominatim), relevés le 7 déc. 2026 et contrôlés un par un (adresse ou nom du lieu, quartier). Corridor de Vasari : tronçon du Ponte Vecchio (relation OSM 21744598). null = non trouvé ou douteux (Giannini : absent d'OSM, adresse sans numéro). Mercato Centrale et De' Neri : relevés le 15 déc. 2026.",
+    "coords_source": "lat/lng : OpenStreetMap (Nominatim), relevés le 7 déc. 2026 et contrôlés un par un (adresse ou nom du lieu, quartier). Corridor de Vasari : tronçon du Ponte Vecchio (relation OSM 21744598). null = non trouvé ou douteux (Giannini : absent d'OSM, adresse sans numéro). Mercato Centrale et De' Neri : relevés le 15 déc. 2026 ; Osteria del Proconsolo le 16 déc.",
     "note": "Données issues de la préparation du voyage avec Claude (conversation du 1er novembre 2026). Horaires et prix relevés à cette date : à revérifier la semaine du départ. Les champs null sont inconnus : ne pas les inventer. v2 (30 nov. 2026) : ajout des conseils de Francesca. v3 (15 déc. 2026) : plan pluie, rythme plus lent, budget serré."
   },
   "trip": {
@@ -591,7 +591,7 @@
       "id": "da-ruggero",
       "name": "Trattoria Da Ruggero",
       "category": "restaurant",
-      "status": "retenu",
+      "status": "option",
       "area": "Porta Romana",
       "address": "Via Senese 89r, 50124 Firenze",
       "lat": 43.757336,
@@ -850,8 +850,25 @@
       "hours": "Étage (halle à manger) : tous les jours, ≈ 9h–23h ou minuit selon les sources. Rez-de-chaussée (marché) : lun–sam le matin, fermé le dimanche.",
       "price": null,
       "why": "La grande halle à manger de l'étage : comptoirs de pizza, pâtes fraîches, fromages et vin, grandes tablées. Très animé.",
-      "tip": "Connu et touristique, plein aux heures des repas : il faut chercher une place. Nerbone est au rez-de-chaussée. ≈ 24 min à pied de l'hôtel, 18 min depuis Santa Croce.",
+      "tip": "Connu et touristique, plein aux heures des repas : il faut chercher une place. Nerbone est au rez-de-chaussée (fermé le dimanche). ≈ 8 min à pied de l'Accademia, ≈ 24 min de l'hôtel.",
       "maps_query": "Mercato Centrale, Firenze"
+    },
+    {
+      "id": "osteria-proconsolo",
+      "name": "Osteria del Proconsolo",
+      "category": "restaurant",
+      "status": "retenu",
+      "area": "Centre (entre le Duomo et Santa Croce)",
+      "address": "Via del Proconsolo 59r, 50122 Firenze",
+      "lat": 43.771753,
+      "lng": 11.257823,
+      "phone": "+39 055 213069",
+      "website": "https://www.osteriadelproconsolo.com",
+      "hours": "Tous les jours ≈ 11h–23h selon plusieurs sites (à vérifier)",
+      "price": "Plats ≈ 9–20 € sur le menu officiel (tagliata 28 €)",
+      "why": "Les pici alla carbonara (grosses pâtes toscanes roulées à la main) et un tiramisu salué dans les avis (« merveilleux », « A1 »). 4,6/5 sur ≈ 5 300 avis Tripadvisor.",
+      "tip": "Réserver : souvent plein. Adresse fréquentée par les touristes (près du Duomo), mais c'est là que les retours sur la carbonara et le tiramisu sont les plus nombreux.",
+      "maps_query": "Osteria del Proconsolo, Via del Proconsolo 59, Firenze"
     },
     {
       "id": "de-neri",
@@ -1062,7 +1079,7 @@
       "id": "da-tito",
       "name": "Antica Trattoria da Tito",
       "category": "restaurant",
-      "status": "retenu",
+      "status": "option",
       "area": "San Marco",
       "address": "Via San Gallo 112R, 50129 Firenze",
       "why": "Cuisine florentine traditionnelle, des primi aux desserts. « Absolument à réserver » selon Francesca. Conseil de Francesca, une amie qui a vécu près de Florence.",
@@ -1194,13 +1211,14 @@
           "highlight": true
         },
         {
-          "time": "13:15",
-          "place_id": "da-ruggero",
-          "title": "Déjeuner",
-          "note": "À réserver. ≈ 15 min à pied depuis Boboli. Plan rapide et moins cher : schiacciata chez I Fratellini.",
+          "time": "13:00",
+          "place_id": "s-forno",
+          "title": "Déjeuner léger",
+          "note": "Panini et gâteaux, à ≈ 10 min à pied de Pitti. Ou schiacciata chez I Fratellini (conseil de Francesca).",
           "alternatives": [
             "fratellini"
-          ]
+          ],
+          "alt_label": "Ou"
         },
         {
           "time": "14:45",
@@ -1223,15 +1241,14 @@
           "highlight": true
         },
         {
-          "time": "19:00",
-          "place_id": "mercato-centrale",
-          "title": "Dîner au Mercato Centrale",
-          "note": "≈ 15 min à pied depuis Santa Croce. Retour en taxi. Options : schiacciata chez De' Neri, à 3 min du marché, ou bistecca chez Perseus (à réserver, taxi).",
+          "time": "19:30",
+          "place_id": "osteria-proconsolo",
+          "title": "Dîner pâtes : carbonara et tiramisu",
+          "note": "À réserver. ≈ 10 min à pied du marché. Pici alla carbonara, puis tiramisu. Retour en taxi (≈ 30 min à pied). Option : schiacciata chez De' Neri.",
           "alternatives": [
-            "de-neri",
-            "perseus"
+            "de-neri"
           ],
-          "alt_label": "Options"
+          "alt_label": "Option"
         }
       ]
     },
@@ -1254,16 +1271,16 @@
           "highlight": true
         },
         {
-          "time": "12:30",
-          "place_id": "da-tito",
-          "title": "Déjeuner florentin",
-          "note": "À réserver. Conseil de Francesca. ≈ 10 min à pied de l'Accademia."
+          "time": "12:00",
+          "place_id": "mercato-centrale",
+          "title": "Déjeuner au Mercato Centrale",
+          "note": "≈ 8 min à pied de l'Accademia. Halle de l'étage, ouverte le dimanche : chacun choisit (pâtes fraîches, pizza…)."
         },
         {
           "time": "15:00",
           "place_id": "brancacci",
           "title": "Chapelle Brancacci",
-          "note": "Taxi pour rentrer, puis 10 min à pied de l'hôtel. Créneau de 30 min réservé."
+          "note": "Taxi depuis le Mercato Centrale, puis 10 min à pied de l'hôtel. Créneau de 30 min réservé."
         },
         {
           "time": "18:30",
@@ -1363,23 +1380,12 @@
       "confirmation": null
     },
     {
-      "id": "r-ruggero",
-      "place_id": "da-ruggero",
-      "label": "Déjeuner Da Ruggero",
+      "id": "r-proconsolo",
+      "place_id": "osteria-proconsolo",
+      "label": "Dîner carbonara à l'Osteria del Proconsolo",
       "date": "2026-12-19",
-      "time": "13:15",
-      "how": "Téléphone +39 055 220542",
-      "url": null,
-      "status": "à faire",
-      "confirmation": null
-    },
-    {
-      "id": "r-tito",
-      "place_id": "da-tito",
-      "label": "Déjeuner Da Tito",
-      "date": "2026-12-20",
-      "time": "12:30",
-      "how": "Téléphone +39 055 472475 (numéro trouvé sur une seule source)",
+      "time": "19:30",
+      "how": "Téléphone +39 055 213069",
       "url": null,
       "status": "à faire",
       "confirmation": null
@@ -1470,7 +1476,8 @@
     "Photos : photos libres de droits (Wikimedia Commons), une par lieu, mises en cache pour le hors ligne.",
     "Plan pluie (15 déc.) : une grosse chose par demi-journée, petit-déjeuner à l'hôtel sans se presser.",
     "Samedi : Offices à 10h, marché de Noël, dîner au Mercato Centrale. Dimanche : le David à 10h30, Da Tito, Brancacci, pizza chez Berberè.",
-    "Retirés : Loggia Roof Bar, Osteria dell'Enoteca (trop cher). En option : Perseus, Piazzale Michelangelo, I Fratellini, De' Neri."
+    "Retirés : Loggia Roof Bar, Osteria dell'Enoteca (trop cher). En option : Perseus, Piazzale Michelangelo, I Fratellini, De' Neri.",
+    "Repas (16 déc.) : une seule trattoria traditionnelle (Bettola, vendredi). Samedi midi léger (S.Forno ou Fratellini), samedi soir carbonara et tiramisu à l'Osteria del Proconsolo, dimanche midi Mercato Centrale. Da Ruggero et Da Tito en option."
   ],
   "dishes": [
     {
