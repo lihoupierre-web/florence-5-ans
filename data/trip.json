@@ -289,7 +289,7 @@
       "hours": "Mar–dim 8h15–18h50, fermé lundi",
       "price": "20 € depuis le 1er févr. 2026 (selon le ministère de la Culture) ; billet combiné avec le Bargello 26 €, valable 48 h",
       "why": "Le David de Michel-Ange, l'immanquable de Florence.",
-      "tip": "Créneau de 10h30 réservé. Une heure suffit. Da Tito est à ≈ 10 min à pied.",
+      "tip": "Réservé le 20 à 11h. Une heure suffit. Le Mercato Centrale est à ≈ 8 min à pied.",
       "maps_query": "Galleria dell'Accademia, Via Ricasoli 58, Firenze",
       "photo": {
         "src": "photos/accademia.jpg",
@@ -1264,14 +1264,14 @@
           "note": "Grasse matinée."
         },
         {
-          "time": "10:30",
+          "time": "11:00",
           "place_id": "accademia",
           "title": "Le David",
-          "note": "Créneau réservé. Taxi depuis l'hôtel. Une heure suffit.",
+          "note": "Réservé à 11h. Taxi depuis l'hôtel vers 10h30. Une heure suffit.",
           "highlight": true
         },
         {
-          "time": "12:00",
+          "time": "12:30",
           "place_id": "mercato-centrale",
           "title": "Déjeuner au Mercato Centrale",
           "note": "≈ 8 min à pied de l'Accademia. Halle de l'étage, ouverte le dimanche : chacun choisit (pâtes fraîches, pizza…)."
@@ -1351,10 +1351,10 @@
       "place_id": "accademia",
       "label": "Galleria dell'Accademia",
       "date": "2026-12-20",
-      "time": "10:30",
-      "how": "Site officiel du musée (billetterie b-ticket), créneaux tous les quarts d'heure. Téléphone +39 055 294883",
+      "time": "11:00",
+      "how": "Réservé (site officiel du musée). Téléphone +39 055 294883",
       "url": "https://www.galleriaaccademiafirenze.it",
-      "status": "à faire",
+      "status": "fait",
       "confirmation": null
     },
     {
@@ -1468,7 +1468,8 @@
     "Retirés : Loggia Roof Bar, Osteria dell'Enoteca (trop cher). En option : Perseus, Piazzale Michelangelo, I Fratellini, De' Neri.",
     "Repas (16 déc.) : une seule trattoria traditionnelle (Bettola, vendredi). Samedi midi léger (S.Forno ou Fratellini), samedi soir carbonara et tiramisu à l'Osteria del Proconsolo, dimanche midi Mercato Centrale. Da Ruggero et Da Tito en option.",
     "Chapelle Brancacci (16 déc.) : en option dimanche, à décider avec Tessa ; pas réservée pour l'instant.",
-    "Offices (16 déc.) : réservés le 19 à 10h30, sans le Corridor de Vasari (murs nus depuis la rénovation, +18 €/pers., créneau contraignant)."
+    "Offices (16 déc.) : réservés le 19 à 10h30, sans le Corridor de Vasari (murs nus depuis la rénovation, +18 €/pers., créneau contraignant).",
+    "Accademia (16 déc.) : réservée le dimanche 20 à 11h."
   ],
   "dishes": [
     {
