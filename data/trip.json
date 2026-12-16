@@ -867,7 +867,7 @@
       "hours": "Tous les jours ≈ 11h–23h selon plusieurs sites (à vérifier)",
       "price": "Plats ≈ 9–20 € sur le menu officiel (tagliata 28 €)",
       "why": "Les pici alla carbonara (grosses pâtes toscanes roulées à la main) et un tiramisu salué dans les avis (« merveilleux », « A1 »). 4,6/5 sur ≈ 5 300 avis Tripadvisor.",
-      "tip": "Réserver : souvent plein. Adresse fréquentée par les touristes (près du Duomo), mais c'est là que les retours sur la carbonara et le tiramisu sont les plus nombreux.",
+      "tip": "Réservé le 19 à 20h. Adresse fréquentée par les touristes (près du Duomo), mais c'est là que les retours sur la carbonara et le tiramisu sont les plus nombreux.",
       "maps_query": "Osteria del Proconsolo, Via del Proconsolo 59, Firenze"
     },
     {
@@ -1241,10 +1241,10 @@
           "highlight": true
         },
         {
-          "time": "19:30",
+          "time": "20:00",
           "place_id": "osteria-proconsolo",
           "title": "Dîner pâtes : carbonara et tiramisu",
-          "note": "À réserver. ≈ 10 min à pied du marché. Pici alla carbonara, puis tiramisu. Retour en taxi (≈ 30 min à pied). Option : schiacciata chez De' Neri.",
+          "note": "Réservé à 20h. ≈ 10 min à pied du marché. Pici alla carbonara, puis tiramisu. Retour en taxi (≈ 30 min à pied). Option : schiacciata chez De' Neri.",
           "alternatives": [
             "de-neri"
           ],
@@ -1373,10 +1373,10 @@
       "place_id": "osteria-proconsolo",
       "label": "Dîner carbonara à l'Osteria del Proconsolo",
       "date": "2026-12-19",
-      "time": "19:30",
-      "how": "Téléphone +39 055 213069",
+      "time": "20:00",
+      "how": "Réservé par téléphone +39 055 213069",
       "url": null,
-      "status": "à faire",
+      "status": "fait",
       "confirmation": null
     }
   ],
@@ -1469,7 +1469,8 @@
     "Repas (16 déc.) : une seule trattoria traditionnelle (Bettola, vendredi). Samedi midi léger (S.Forno ou Fratellini), samedi soir carbonara et tiramisu à l'Osteria del Proconsolo, dimanche midi Mercato Centrale. Da Ruggero et Da Tito en option.",
     "Chapelle Brancacci (16 déc.) : en option dimanche, à décider avec Tessa ; pas réservée pour l'instant.",
     "Offices (16 déc.) : réservés le 19 à 10h30, sans le Corridor de Vasari (murs nus depuis la rénovation, +18 €/pers., créneau contraignant).",
-    "Accademia (16 déc.) : réservée le dimanche 20 à 11h."
+    "Accademia (16 déc.) : réservée le dimanche 20 à 11h.",
+    "Osteria del Proconsolo (16 déc.) : réservée le samedi 19 à 20h."
   ],
   "dishes": [
     {
